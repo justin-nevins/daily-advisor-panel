@@ -1,0 +1,313 @@
+{
+  "quotes": [
+    {
+      "id": "ma1",
+      "author": "Marcus Aurelius",
+      "text": "You have power over your mind – not outside events. Realize this, and you will find strength.",
+      "source": "Meditations",
+      "topics": ["control", "mind", "strength", "perception"]
+    },
+    {
+      "id": "ma2",
+      "author": "Marcus Aurelius",
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "source": "Meditations",
+      "topics": ["obstacles", "action", "adversity", "opportunity"]
+    },
+    {
+      "id": "ma3",
+      "author": "Marcus Aurelius",
+      "text": "Waste no more time arguing what a good man should be. Be one.",
+      "source": "Meditations",
+      "topics": ["action", "virtue", "character", "practice"]
+    },
+    {
+      "id": "ma4",
+      "author": "Marcus Aurelius",
+      "text": "If you are distressed by anything external, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment.",
+      "source": "Meditations",
+      "topics": ["perception", "pain", "judgment", "control"]
+    },
+    {
+      "id": "ma5",
+      "author": "Marcus Aurelius",
+      "text": "Choose not to be harmed – and you won't feel harmed. Don't feel harmed – and you haven't been.",
+      "source": "Meditations",
+      "topics": ["harm", "choice", "perception", "resilience"]
+    },
+    {
+      "id": "ma6",
+      "author": "Marcus Aurelius",
+      "text": "The best revenge is not to be like your enemy.",
+      "source": "Meditations",
+      "topics": ["revenge", "character", "virtue", "enemies"]
+    },
+    {
+      "id": "ma7",
+      "author": "Marcus Aurelius",
+      "text": "Be tolerant with others and strict with yourself.",
+      "source": "Meditations",
+      "topics": ["tolerance", "self-discipline", "judgment", "relationships"]
+    },
+    {
+      "id": "ma8",
+      "author": "Marcus Aurelius",
+      "text": "Think of yourself as dead. You have lived your life. Now take what's left and live it properly.",
+      "source": "Meditations",
+      "topics": ["death", "urgency", "mortality", "living well"]
+    },
+    {
+      "id": "ma9",
+      "author": "Marcus Aurelius",
+      "text": "It's unfortunate that this has happened. No. It's fortunate that this has happened and I've remained unharmed.",
+      "source": "Meditations",
+      "topics": ["perspective", "adversity", "gratitude", "reframing"]
+    },
+    {
+      "id": "ma10",
+      "author": "Marcus Aurelius",
+      "text": "Your mind will take the shape of what you frequently hold in thought.",
+      "source": "Meditations",
+      "topics": ["mind", "thoughts", "habits", "character"]
+    },
+    {
+      "id": "ma11",
+      "author": "Marcus Aurelius",
+      "text": "Because most of what we say and do is not essential. Ask yourself at every moment, 'Is this necessary?'",
+      "source": "Meditations",
+      "topics": ["essentialism", "focus", "necessity", "simplicity"]
+    },
+    {
+      "id": "ma12",
+      "author": "Marcus Aurelius",
+      "text": "Accept the things to which fate binds you and love the people with whom fate brings you together.",
+      "source": "Meditations",
+      "topics": ["acceptance", "fate", "amor fati", "relationships"]
+    },
+    {
+      "id": "ma13",
+      "author": "Marcus Aurelius",
+      "text": "Do not act as if you were going to live ten thousand years. Death hangs over you. While you live, while it is in your power, be good.",
+      "source": "Meditations",
+      "topics": ["mortality", "urgency", "virtue", "memento mori"]
+    },
+    {
+      "id": "ma14",
+      "author": "Marcus Aurelius",
+      "text": "It's all in how you perceive it. You're in control. You can dispense with misperception at will.",
+      "source": "Meditations",
+      "topics": ["perception", "control", "choice", "mind"]
+    },
+    {
+      "id": "ma15",
+      "author": "Marcus Aurelius",
+      "text": "Dig deep within yourself, for there is a fountain of goodness ever ready to flow if you will keep digging.",
+      "source": "Meditations",
+      "topics": ["inner work", "goodness", "self-improvement", "virtue"]
+    },
+    {
+      "id": "ep1",
+      "author": "Epictetus",
+      "text": "Some things are in our control and others not. Things in our control are opinion, pursuit, desire, aversion, and, in a word, whatever is our own action. Things not in our control are body, property, reputation, command, and, in one word, whatever is not our action.",
+      "source": "Enchiridion, 1",
+      "topics": ["dichotomy of control", "control", "externals", "internals"]
+    },
+    {
+      "id": "ep2",
+      "author": "Epictetus",
+      "text": "We are disturbed not by things, but by the views which we take of them.",
+      "source": "Enchiridion, 5",
+      "topics": ["perception", "disturbance", "judgment", "emotions"]
+    },
+    {
+      "id": "ep3",
+      "author": "Epictetus",
+      "text": "No man is free who is not master of himself.",
+      "source": "Discourses, Book II",
+      "topics": ["freedom", "self-mastery", "discipline", "autonomy"]
+    },
+    {
+      "id": "ep4",
+      "author": "Epictetus",
+      "text": "Don't demand that things happen as you wish, but wish that they happen as they do happen, and you will go on well.",
+      "source": "Enchiridion, 8",
+      "topics": ["acceptance", "wishes", "reality", "contentment"]
+    },
+    {
+      "id": "ep5",
+      "author": "Epictetus",
+      "text": "It is difficulties that show what men are. First say to yourself what you would be; and then do what you have to do.",
+      "source": "Discourses",
+      "topics": ["adversity", "character", "action", "identity"]
+    },
+    {
+      "id": "ep6",
+      "author": "Epictetus",
+      "text": "There is only one way to happiness and that is to cease worrying about things which are beyond the power of our will.",
+      "source": "Discourses, Book IV",
+      "topics": ["happiness", "worry", "control", "will"]
+    },
+    {
+      "id": "ep7",
+      "author": "Epictetus",
+      "text": "I cannot escape death, but at least I can escape the fear of it.",
+      "source": "Discourses, Book I",
+      "topics": ["death", "fear", "courage", "acceptance"]
+    },
+    {
+      "id": "ep8",
+      "author": "Epictetus",
+      "text": "What say you, fellow? Chain me? My leg you will chain—yes, but my will—no, not even Zeus can conquer that.",
+      "source": "Discourses",
+      "topics": ["freedom", "will", "slavery", "resilience"]
+    },
+    {
+      "id": "ep9",
+      "author": "Epictetus",
+      "text": "When you are offended at any man's fault, turn to yourself and study your own failings.",
+      "source": "Enchiridion",
+      "topics": ["judgment", "self-reflection", "faults", "humility"]
+    },
+    {
+      "id": "ep10",
+      "author": "Epictetus",
+      "text": "Man is not worried by real problems so much as by his imagined anxieties about real problems.",
+      "source": "Discourses",
+      "topics": ["anxiety", "imagination", "worry", "perception"]
+    },
+    {
+      "id": "ep11",
+      "author": "Epictetus",
+      "text": "Freedom is the only worthy goal in life. It is won by disregarding things that lie beyond our control.",
+      "source": "Discourses",
+      "topics": ["freedom", "control", "goals", "externals"]
+    },
+    {
+      "id": "sn1",
+      "author": "Seneca",
+      "text": "We suffer more in imagination than in reality.",
+      "source": "Letters to Lucilius",
+      "topics": ["suffering", "imagination", "anxiety", "reality"]
+    },
+    {
+      "id": "sn2",
+      "author": "Seneca",
+      "text": "It is not that we have so little time but that we lose so much.",
+      "source": "On the Shortness of Life",
+      "topics": ["time", "waste", "life", "priorities"]
+    },
+    {
+      "id": "sn3",
+      "author": "Seneca",
+      "text": "A gem cannot be polished without friction, nor a man perfected without trials.",
+      "source": "Letters to Lucilius",
+      "topics": ["adversity", "growth", "trials", "character"]
+    },
+    {
+      "id": "sn4",
+      "author": "Seneca",
+      "text": "What progress, you ask, have I made? I have begun to be a friend to myself.",
+      "source": "Letters to Lucilius",
+      "topics": ["self-love", "progress", "friendship", "self-improvement"]
+    },
+    {
+      "id": "sn5",
+      "author": "Seneca",
+      "text": "If you really want to escape the things that harass you, what you're needing is not to be in a different place but to be a different person.",
+      "source": "Letters to Lucilius",
+      "topics": ["change", "escape", "self-transformation", "location"]
+    },
+    {
+      "id": "sn6",
+      "author": "Seneca",
+      "text": "True happiness is to enjoy the present, without anxious dependence upon the future.",
+      "source": "Letters to Lucilius",
+      "topics": ["happiness", "present", "future", "anxiety"]
+    },
+    {
+      "id": "sn7",
+      "author": "Seneca",
+      "text": "It is not the man who has too little, but the man who craves more, that is poor.",
+      "source": "Letters to Lucilius",
+      "topics": ["wealth", "desire", "poverty", "contentment"]
+    },
+    {
+      "id": "sn8",
+      "author": "Seneca",
+      "text": "If you live in harmony with nature you will never be poor; if you live according what others think, you will never be rich.",
+      "source": "Letters to Lucilius",
+      "topics": ["nature", "wealth", "opinion", "simplicity"]
+    },
+    {
+      "id": "sn9",
+      "author": "Seneca",
+      "text": "The greatest obstacle to living is expectancy, which depends upon the morrow and wastes today.",
+      "source": "On the Shortness of Life",
+      "topics": ["expectation", "present", "future", "living"]
+    },
+    {
+      "id": "sn10",
+      "author": "Seneca",
+      "text": "It is the power of the mind to be unconquerable.",
+      "source": "Letters to Lucilius",
+      "topics": ["mind", "strength", "unconquerable", "resilience"]
+    },
+    {
+      "id": "sn11",
+      "author": "Seneca",
+      "text": "Cease to hope and you will cease to fear.",
+      "source": "Letters to Lucilius",
+      "topics": ["hope", "fear", "equanimity", "present"]
+    },
+    {
+      "id": "sn12",
+      "author": "Seneca",
+      "text": "Life is long if you know how to use it.",
+      "source": "On the Shortness of Life",
+      "topics": ["life", "time", "wisdom", "living well"]
+    },
+    {
+      "id": "sn13",
+      "author": "Seneca",
+      "text": "Of this one thing make sure against your dying day - that your faults die before you do.",
+      "source": "Letters to Lucilius",
+      "topics": ["death", "faults", "self-improvement", "character"]
+    },
+    {
+      "id": "sn14",
+      "author": "Seneca",
+      "text": "Until we have begun to go without them, we fail to realize how unnecessary many things are. We've been using them not because we needed them but because we had them.",
+      "source": "Letters to Lucilius",
+      "topics": ["simplicity", "necessity", "possessions", "minimalism"]
+    }
+  ],
+  "metadata": {
+    "advisor": "Architect of Resilience (Neo-Stoic)",
+    "total_quotes": 40,
+    "authors": {
+      "Marcus Aurelius": 15,
+      "Epictetus": 11,
+      "Seneca": 14
+    },
+    "primary_sources": [
+      "Meditations (Marcus Aurelius)",
+      "Enchiridion (Epictetus)",
+      "Discourses (Epictetus)",
+      "Letters to Lucilius (Seneca)",
+      "On the Shortness of Life (Seneca)"
+    ],
+    "topics_covered": [
+      "dichotomy of control",
+      "perception",
+      "adversity",
+      "death/mortality",
+      "self-mastery",
+      "time",
+      "happiness",
+      "virtue",
+      "action",
+      "acceptance"
+    ],
+    "last_updated": "2025-11-27"
+  }
+}

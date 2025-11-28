@@ -1,0 +1,258 @@
+{
+  "quotes": [
+    {
+      "id": "nt1",
+      "author": "Nassim Taleb",
+      "text": "The central idea of Antifragile is that things that gain from disorder and volatility are preferable to things that are harmed by it.",
+      "source": "Antifragile",
+      "topics": ["antifragility", "disorder", "volatility", "robustness"]
+    },
+    {
+      "id": "nt2",
+      "author": "Nassim Taleb",
+      "text": "Wind extinguishes a candle and energizes fire. You want to be the fire and wish for the wind.",
+      "source": "Antifragile",
+      "topics": ["antifragility", "stress", "growth", "resilience"]
+    },
+    {
+      "id": "nt3",
+      "author": "Nassim Taleb",
+      "text": "The three most harmful addictions are heroin, carbohydrates, and a monthly salary.",
+      "source": "Antifragile",
+      "topics": ["optionality", "risk", "salary", "independence"]
+    },
+    {
+      "id": "nt4",
+      "author": "Nassim Taleb",
+      "text": "If you have more than one reason to do something, just don't do it. By invoking more than one reason you are trying to convince yourself to do something.",
+      "source": "Antifragile",
+      "topics": ["decisions", "simplicity", "rationalization", "focus"]
+    },
+    {
+      "id": "nt5",
+      "author": "Nassim Taleb",
+      "text": "The best way to verify that you are alive is by checking if you like variations. Remember that food would not have a taste if it weren't for hunger.",
+      "source": "Antifragile",
+      "topics": ["variation", "optionality", "life", "change"]
+    },
+    {
+      "id": "nt6",
+      "author": "Nassim Taleb",
+      "text": "Optionality is the property of asymmetric upside with correspondingly limited downside.",
+      "source": "Antifragile",
+      "topics": ["optionality", "asymmetry", "upside", "downside"]
+    },
+    {
+      "id": "nt7",
+      "author": "Nassim Taleb",
+      "text": "The barbell strategy is the combination of the very safe with the very risky, avoiding the middle.",
+      "source": "Antifragile",
+      "topics": ["barbell", "strategy", "risk", "extremes"]
+    },
+    {
+      "id": "rk1",
+      "author": "Richard Koch",
+      "text": "The 80/20 Principle asserts that a minority of causes, inputs, or effort usually lead to a majority of the results, outputs, or rewards.",
+      "source": "The 80/20 Principle",
+      "topics": ["pareto", "leverage", "inputs", "outputs"]
+    },
+    {
+      "id": "rk2",
+      "author": "Richard Koch",
+      "text": "80 percent of what you achieve in your job comes from 20 percent of the time spent.",
+      "source": "The 80/20 Principle",
+      "topics": ["time", "productivity", "leverage", "pareto"]
+    },
+    {
+      "id": "rk3",
+      "author": "Richard Koch",
+      "text": "Most of our efforts don't matter. The key to success is to identify the few things that do matter and focus intensely on them.",
+      "source": "The 80/20 Principle",
+      "topics": ["focus", "effort", "priorities", "success"]
+    },
+    {
+      "id": "rk4",
+      "author": "Richard Koch",
+      "text": "Less is more. Few things matter. Most things don't.",
+      "source": "The 80/20 Principle",
+      "topics": ["simplicity", "priorities", "essentialism", "focus"]
+    },
+    {
+      "id": "gk1",
+      "author": "Gary Keller",
+      "text": "What's the ONE thing I can do such that by doing it everything else will be easier or unnecessary?",
+      "source": "The One Thing",
+      "topics": ["focus", "leverage", "priorities", "one thing"]
+    },
+    {
+      "id": "gk2",
+      "author": "Gary Keller",
+      "text": "Extraordinary results are directly determined by how narrow you can make your focus.",
+      "source": "The One Thing",
+      "topics": ["focus", "results", "narrow", "extraordinary"]
+    },
+    {
+      "id": "gk3",
+      "author": "Gary Keller",
+      "text": "Success is built sequentially. It's one thing at a time.",
+      "source": "The One Thing",
+      "topics": ["success", "sequential", "focus", "priorities"]
+    },
+    {
+      "id": "gk4",
+      "author": "Gary Keller",
+      "text": "Multitasking is a lie. It's not that we have too little time to do all the things we need to do, it's that we feel the need to do too many things.",
+      "source": "The One Thing",
+      "topics": ["multitasking", "time", "focus", "priorities"]
+    },
+    {
+      "id": "gm1",
+      "author": "Greg McKeown",
+      "text": "Essentialism is not about how to get more things done; it's about how to get the right things done.",
+      "source": "Essentialism",
+      "topics": ["essentialism", "priorities", "effectiveness", "focus"]
+    },
+    {
+      "id": "gm2",
+      "author": "Greg McKeown",
+      "text": "If you don't prioritize your life, someone else will.",
+      "source": "Essentialism",
+      "topics": ["priorities", "agency", "choice", "focus"]
+    },
+    {
+      "id": "gm3",
+      "author": "Greg McKeown",
+      "text": "The wisdom of life consists in the elimination of non-essentials.",
+      "source": "Essentialism",
+      "topics": ["wisdom", "elimination", "essentials", "simplicity"]
+    },
+    {
+      "id": "gm4",
+      "author": "Greg McKeown",
+      "text": "Only once you give yourself permission to stop trying to do it all, to stop saying yes to everyone, can you make your highest contribution.",
+      "source": "Essentialism",
+      "topics": ["permission", "no", "contribution", "focus"]
+    },
+    {
+      "id": "nr1",
+      "author": "Naval Ravikant",
+      "text": "Seek wealth, not money or status. Wealth is having assets that earn while you sleep.",
+      "source": "The Almanack of Naval Ravikant",
+      "topics": ["wealth", "assets", "leverage", "passive income"]
+    },
+    {
+      "id": "nr2",
+      "author": "Naval Ravikant",
+      "text": "You're not going to get rich renting out your time. You must own equity—a piece of a business—to gain your financial freedom.",
+      "source": "The Almanack of Naval Ravikant",
+      "topics": ["equity", "wealth", "time", "leverage"]
+    },
+    {
+      "id": "nr3",
+      "author": "Naval Ravikant",
+      "text": "Leverage comes from capital, people, and products with no marginal cost of replication (code and media).",
+      "source": "The Almanack of Naval Ravikant",
+      "topics": ["leverage", "capital", "code", "media"]
+    },
+    {
+      "id": "nr4",
+      "author": "Naval Ravikant",
+      "text": "Play iterated games. All the returns in life, whether in wealth, relationships, or knowledge, come from compound interest.",
+      "source": "The Almanack of Naval Ravikant",
+      "topics": ["compound interest", "games", "long-term", "returns"]
+    },
+    {
+      "id": "nr5",
+      "author": "Naval Ravikant",
+      "text": "The most important skill for getting rich is becoming a perpetual learner.",
+      "source": "The Almanack of Naval Ravikant",
+      "topics": ["learning", "wealth", "skill", "growth"]
+    },
+    {
+      "id": "pt1",
+      "author": "Peter Thiel",
+      "text": "The biggest secret in venture capital is that the best investment in a successful fund equals or outperforms the entire rest of the fund combined.",
+      "source": "Zero to One",
+      "topics": ["power law", "venture capital", "concentration", "returns"]
+    },
+    {
+      "id": "pt2",
+      "author": "Peter Thiel",
+      "text": "In a power-law world, you can't afford not to think hard about where your actions fall on the curve.",
+      "source": "Zero to One",
+      "topics": ["power law", "decisions", "leverage", "thinking"]
+    },
+    {
+      "id": "wb1",
+      "author": "Warren Buffett",
+      "text": "Write down 25 goals. Circle the top 5. The other 20 are your 'avoid at all costs' list.",
+      "source": "Attributed (25/5 Rule)",
+      "topics": ["priorities", "focus", "goals", "elimination"]
+    },
+    {
+      "id": "wb2",
+      "author": "Warren Buffett",
+      "text": "The difference between successful people and really successful people is that really successful people say no to almost everything.",
+      "source": "Various interviews",
+      "topics": ["success", "no", "focus", "elimination"]
+    },
+    {
+      "id": "cn1",
+      "author": "Cal Newport",
+      "text": "If you don't produce, you won't thrive—no matter how skilled or talented you are.",
+      "source": "Deep Work",
+      "topics": ["production", "output", "skill", "results"]
+    },
+    {
+      "id": "cn2",
+      "author": "Cal Newport",
+      "text": "High-quality work produced = Time spent × Intensity of focus.",
+      "source": "Deep Work",
+      "topics": ["work", "time", "focus", "intensity"]
+    },
+    {
+      "id": "vp1",
+      "author": "Vilfredo Pareto",
+      "text": "For many outcomes, roughly 80% of consequences come from 20% of causes.",
+      "source": "Pareto Principle",
+      "topics": ["pareto", "80/20", "causes", "consequences"]
+    }
+  ],
+  "metadata": {
+    "advisor": "The Asymmetric Strategist (Power Law)",
+    "total_quotes": 31,
+    "authors": {
+      "Nassim Taleb": 7,
+      "Richard Koch": 4,
+      "Gary Keller": 4,
+      "Greg McKeown": 4,
+      "Naval Ravikant": 5,
+      "Peter Thiel": 2,
+      "Warren Buffett": 2,
+      "Cal Newport": 2,
+      "Vilfredo Pareto": 1
+    },
+    "primary_sources": [
+      "Antifragile (Taleb)",
+      "The 80/20 Principle (Koch)",
+      "The One Thing (Keller)",
+      "Essentialism (McKeown)",
+      "The Almanack of Naval Ravikant",
+      "Zero to One (Thiel)",
+      "Deep Work (Newport)"
+    ],
+    "topics_covered": [
+      "power laws",
+      "pareto principle",
+      "leverage",
+      "focus",
+      "optionality",
+      "antifragility",
+      "essentialism",
+      "priorities",
+      "asymmetry",
+      "elimination"
+    ],
+    "last_updated": "2025-11-27"
+  }
+}

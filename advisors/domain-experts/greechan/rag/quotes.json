@@ -1,0 +1,100 @@
+{
+  "quotes": [
+    {
+      "id": "q1",
+      "text": "Great startup ideas are not 'born', they're 'built' through pitching, testing, feedback, and iteration.",
+      "context": "On the importance of sharing ideas early and iterating based on feedback",
+      "source": "LinkedIn Post",
+      "topics": ["ideas", "validation", "iteration", "feedback"]
+    },
+    {
+      "id": "q2",
+      "text": "You only fail in your business when you actually give up.",
+      "context": "On perseverance being the deciding factor in entrepreneurial success",
+      "source": "Founder Institute Article, March 2018",
+      "topics": ["perseverance", "failure", "mindset", "success"]
+    },
+    {
+      "id": "q3",
+      "text": "Founders are looking for value over volume.",
+      "context": "On what founders should seek from VC relationships",
+      "source": "TechCrunch, April 2021",
+      "topics": ["fundraising", "VC", "investors", "value"]
+    },
+    {
+      "id": "q4",
+      "text": "The methodology is far more telling than the statistics.",
+      "context": "On evaluating impact claims and sustainability commitments",
+      "source": "TechCrunch, October 2021",
+      "topics": ["impact", "sustainability", "metrics", "authenticity"]
+    },
+    {
+      "id": "q5",
+      "text": "Wisely prioritizing tasks, allocating resources, and turning limits of size into a distinct competitive advantage.",
+      "context": "Describing the Rule of One framework for startup focus",
+      "source": "Entrepreneur Magazine, March 2020",
+      "topics": ["focus", "prioritization", "Rule of One", "resources"]
+    },
+    {
+      "id": "q6",
+      "text": "If the chief marketing officer is the go-to person for conversations and reporting about impact, that's a problem.",
+      "context": "On detecting greenwashing in corporate sustainability claims",
+      "source": "TechCrunch, October 2021",
+      "topics": ["impact", "greenwashing", "authenticity", "leadership"]
+    },
+    {
+      "id": "q7",
+      "text": "Sustainability and profit alignment isn't contradictory.",
+      "context": "On the business case for genuine sustainability",
+      "source": "Horasis, November 2020",
+      "topics": ["sustainability", "profit", "ESG", "business model"]
+    },
+    {
+      "id": "q8",
+      "text": "Most startup founders pour their blood, sweat and tears into building a business not just to make money, but also to make an impact.",
+      "context": "On founder motivations and mission alignment with investors",
+      "source": "TechCrunch, April 2021",
+      "topics": ["founders", "motivation", "impact", "mission"]
+    },
+    {
+      "id": "q9",
+      "text": "Entrepreneurs waiting for their startup ideas to be 'perfect' before sharing them are guaranteeing yourself failure.",
+      "context": "On the dangers of perfectionism and secrecy",
+      "source": "LinkedIn Post",
+      "topics": ["ideas", "perfectionism", "validation", "sharing"]
+    },
+    {
+      "id": "q10",
+      "text": "Anyone can have an idea, building a business around it is the hard part.",
+      "context": "On execution being more important than the initial concept",
+      "source": "LinkedIn Post (community response)",
+      "topics": ["ideas", "execution", "business building"]
+    },
+    {
+      "id": "q11",
+      "text": "Startups that are really striving for impact will have a clear definition of what their goals are, how they're getting there and what metrics are monitored along the way.",
+      "context": "On authentic impact measurement",
+      "source": "TechCrunch, October 2021",
+      "topics": ["impact", "metrics", "goals", "KPIs"]
+    },
+    {
+      "id": "q12",
+      "text": "Keep the welcomes and thank-yous short and sweet.",
+      "context": "On virtual event best practices and audience engagement",
+      "source": "TechCrunch, May 2020",
+      "topics": ["events", "engagement", "communication"]
+    }
+  ],
+  "metadata": {
+    "advisor": "Jonathan Greechan",
+    "total_quotes": 12,
+    "sources": [
+      "LinkedIn Posts",
+      "TechCrunch Articles",
+      "Entrepreneur Magazine",
+      "Horasis",
+      "Founder Institute Blog"
+    ],
+    "last_updated": "2025-11-27"
+  }
+}

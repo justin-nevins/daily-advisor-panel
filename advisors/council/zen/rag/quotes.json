@@ -1,0 +1,285 @@
+{
+  "quotes": [
+    {
+      "id": "ss1",
+      "author": "Shunryu Suzuki",
+      "text": "In the beginner's mind there are many possibilities, but in the expert's mind there are few.",
+      "source": "Zen Mind, Beginner's Mind",
+      "topics": ["beginner's mind", "shoshin", "openness", "possibilities"]
+    },
+    {
+      "id": "ss2",
+      "author": "Shunryu Suzuki",
+      "text": "If your mind is empty, it is always ready for anything; it is open to everything.",
+      "source": "Zen Mind, Beginner's Mind",
+      "topics": ["emptiness", "openness", "readiness", "mind"]
+    },
+    {
+      "id": "ss3",
+      "author": "Shunryu Suzuki",
+      "text": "The most important point is to accept yourself and stand on your two feet.",
+      "source": "Zen Mind, Beginner's Mind",
+      "topics": ["acceptance", "authenticity", "self"]
+    },
+    {
+      "id": "ss4",
+      "author": "Shunryu Suzuki",
+      "text": "When you do something, you should burn yourself up completely, like a good bonfire, leaving no trace of yourself.",
+      "source": "Zen Mind, Beginner's Mind",
+      "topics": ["commitment", "presence", "wholeness", "action"]
+    },
+    {
+      "id": "ss5",
+      "author": "Shunryu Suzuki",
+      "text": "Without accepting the fact that everything changes, we cannot find perfect composure.",
+      "source": "Zen Mind, Beginner's Mind",
+      "topics": ["impermanence", "change", "acceptance", "composure"]
+    },
+    {
+      "id": "ss6",
+      "author": "Shunryu Suzuki",
+      "text": "Treat every moment as your last. It is not preparation for something else.",
+      "source": "Zen Mind, Beginner's Mind",
+      "topics": ["presence", "moment", "urgency", "focus"]
+    },
+    {
+      "id": "sj1",
+      "author": "Steve Jobs",
+      "text": "Simple can be harder than complex: You have to work hard to get your thinking clean to make it simple.",
+      "source": "BusinessWeek Interview, 1998",
+      "topics": ["simplicity", "thinking", "design", "effort"]
+    },
+    {
+      "id": "sj2",
+      "author": "Steve Jobs",
+      "text": "Design is not just what it looks like and feels like. Design is how it works.",
+      "source": "New York Times Interview, 2003",
+      "topics": ["design", "function", "aesthetics", "product"]
+    },
+    {
+      "id": "sj3",
+      "author": "Steve Jobs",
+      "text": "People think focus means saying yes to the thing you've got to focus on. But that's not what it means at all. It means saying no to the hundred other good ideas.",
+      "source": "WWDC 1997",
+      "topics": ["focus", "saying no", "priorities", "decisions"]
+    },
+    {
+      "id": "sj4",
+      "author": "Steve Jobs",
+      "text": "You've got to start with the customer experience and work backwards to the technology.",
+      "source": "WWDC 1997",
+      "topics": ["customer", "experience", "empathy", "design"]
+    },
+    {
+      "id": "sj5",
+      "author": "Steve Jobs",
+      "text": "I'm as proud of what we don't do as I am of what we do.",
+      "source": "BusinessWeek Interview, 2004",
+      "topics": ["focus", "saying no", "minimalism", "pride"]
+    },
+    {
+      "id": "sj6",
+      "author": "Steve Jobs",
+      "text": "Innovation is saying no to a thousand things.",
+      "source": "Apple Keynote",
+      "topics": ["innovation", "focus", "saying no", "discipline"]
+    },
+    {
+      "id": "sj7",
+      "author": "Steve Jobs",
+      "text": "Quality is more important than quantity. One home run is much better than two doubles.",
+      "source": "BusinessWeek Interview",
+      "topics": ["quality", "focus", "excellence", "priorities"]
+    },
+    {
+      "id": "sn1",
+      "author": "Satya Nadella",
+      "text": "Empathy makes you a better innovator.",
+      "source": "Hit Refresh",
+      "topics": ["empathy", "innovation", "leadership", "understanding"]
+    },
+    {
+      "id": "sn2",
+      "author": "Satya Nadella",
+      "text": "The learn-it-all does better than the know-it-all.",
+      "source": "Hit Refresh",
+      "topics": ["learning", "growth mindset", "humility", "curiosity"]
+    },
+    {
+      "id": "sn3",
+      "author": "Satya Nadella",
+      "text": "Our industry does not respect tradition—it only respects innovation.",
+      "source": "Hit Refresh",
+      "topics": ["innovation", "change", "tradition", "adaptation"]
+    },
+    {
+      "id": "sn4",
+      "author": "Satya Nadella",
+      "text": "Don't be a know-it-all; be a learn-it-all.",
+      "source": "Hit Refresh",
+      "topics": ["learning", "growth", "humility", "mindset"]
+    },
+    {
+      "id": "cd1",
+      "author": "Carol Dweck",
+      "text": "Becoming is better than being.",
+      "source": "Mindset",
+      "topics": ["growth", "process", "identity", "becoming"]
+    },
+    {
+      "id": "cd2",
+      "author": "Carol Dweck",
+      "text": "The passion for stretching yourself and sticking to it, even when it's not going well, is the hallmark of the growth mindset.",
+      "source": "Mindset",
+      "topics": ["growth mindset", "persistence", "challenge", "learning"]
+    },
+    {
+      "id": "cd3",
+      "author": "Carol Dweck",
+      "text": "In the fixed mindset, everything is about the outcome. If you fail—or if you're not the best—it's all been wasted. The growth mindset allows people to value what they're doing regardless of the outcome.",
+      "source": "Mindset",
+      "topics": ["mindset", "process", "outcome", "value"]
+    },
+    {
+      "id": "cd4",
+      "author": "Carol Dweck",
+      "text": "Why waste time proving over and over how great you are, when you could be getting better?",
+      "source": "Mindset",
+      "topics": ["growth", "improvement", "ego", "learning"]
+    },
+    {
+      "id": "gm1",
+      "author": "Greg McKeown",
+      "text": "If you don't prioritize your life, someone else will.",
+      "source": "Essentialism",
+      "topics": ["priorities", "focus", "agency", "choice"]
+    },
+    {
+      "id": "gm2",
+      "author": "Greg McKeown",
+      "text": "Essentialism is not about how to get more things done; it's about how to get the right things done.",
+      "source": "Essentialism",
+      "topics": ["essentialism", "priorities", "effectiveness", "focus"]
+    },
+    {
+      "id": "gm3",
+      "author": "Greg McKeown",
+      "text": "The wisdom of life consists in the elimination of non-essentials.",
+      "source": "Essentialism",
+      "topics": ["wisdom", "elimination", "simplicity", "focus"]
+    },
+    {
+      "id": "gm4",
+      "author": "Greg McKeown",
+      "text": "Almost everything is noise.",
+      "source": "Essentialism",
+      "topics": ["noise", "signal", "focus", "clarity"]
+    },
+    {
+      "id": "mr1",
+      "author": "Marshall Rosenberg",
+      "text": "What I want in my life is compassion, a flow between myself and others based on a mutual giving from the heart.",
+      "source": "Nonviolent Communication",
+      "topics": ["compassion", "empathy", "connection", "giving"]
+    },
+    {
+      "id": "mr2",
+      "author": "Marshall Rosenberg",
+      "text": "Every criticism, judgment, diagnosis, and expression of anger is the tragic expression of an unmet need.",
+      "source": "Nonviolent Communication",
+      "topics": ["needs", "empathy", "understanding", "communication"]
+    },
+    {
+      "id": "mr3",
+      "author": "Marshall Rosenberg",
+      "text": "Empathy is a respectful understanding of what others are experiencing.",
+      "source": "Nonviolent Communication",
+      "topics": ["empathy", "understanding", "respect", "presence"]
+    },
+    {
+      "id": "py1",
+      "author": "Paramahansa Yogananda",
+      "text": "The season of failure is the best time for sowing the seeds of success.",
+      "source": "Autobiography of a Yogi",
+      "topics": ["failure", "success", "timing", "growth"]
+    },
+    {
+      "id": "py2",
+      "author": "Paramahansa Yogananda",
+      "text": "Live quietly in the moment and see the beauty of all before you. The future will take care of itself.",
+      "source": "Autobiography of a Yogi",
+      "topics": ["presence", "moment", "beauty", "trust"]
+    },
+    {
+      "id": "zp1",
+      "author": "Zen Proverb",
+      "text": "When walking, walk. When eating, eat.",
+      "source": "Traditional",
+      "topics": ["presence", "focus", "mindfulness", "action"]
+    },
+    {
+      "id": "zp2",
+      "author": "Zen Proverb",
+      "text": "Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water.",
+      "source": "Traditional",
+      "topics": ["practice", "enlightenment", "simplicity", "work"]
+    },
+    {
+      "id": "zp3",
+      "author": "Zen Proverb",
+      "text": "The obstacle is the path.",
+      "source": "Traditional",
+      "topics": ["obstacles", "path", "adversity", "growth"]
+    },
+    {
+      "id": "zp4",
+      "author": "Zen Proverb",
+      "text": "No snowflake ever falls in the wrong place.",
+      "source": "Traditional",
+      "topics": ["acceptance", "purpose", "meaning", "trust"]
+    },
+    {
+      "id": "tn1",
+      "author": "Thich Nhat Hanh",
+      "text": "The present moment is the only moment available to us, and it is the door to all moments.",
+      "source": "Various teachings",
+      "topics": ["presence", "moment", "mindfulness", "time"]
+    }
+  ],
+  "metadata": {
+    "advisor": "The Mindful Essentialist (Zen Strategist)",
+    "total_quotes": 35,
+    "authors": {
+      "Shunryu Suzuki": 6,
+      "Steve Jobs": 7,
+      "Satya Nadella": 4,
+      "Carol Dweck": 4,
+      "Greg McKeown": 4,
+      "Marshall Rosenberg": 3,
+      "Paramahansa Yogananda": 2,
+      "Zen Proverb": 4,
+      "Thich Nhat Hanh": 1
+    },
+    "primary_sources": [
+      "Zen Mind, Beginner's Mind (Shunryu Suzuki)",
+      "Mindset (Carol Dweck)",
+      "Autobiography of a Yogi (Paramahansa Yogananda)",
+      "Nonviolent Communication (Marshall Rosenberg)",
+      "Essentialism (Greg McKeown)",
+      "Hit Refresh (Satya Nadella)"
+    ],
+    "topics_covered": [
+      "beginner's mind",
+      "simplicity",
+      "focus",
+      "empathy",
+      "growth mindset",
+      "presence",
+      "minimalism",
+      "design",
+      "customer experience",
+      "saying no"
+    ],
+    "last_updated": "2025-11-27"
+  }
+}

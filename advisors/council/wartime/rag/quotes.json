@@ -1,0 +1,290 @@
+{
+  "quotes": [
+    {
+      "id": "st1",
+      "author": "Sun Tzu",
+      "text": "All warfare is based on deception.",
+      "source": "The Art of War",
+      "topics": ["deception", "strategy", "warfare", "tactics"]
+    },
+    {
+      "id": "st2",
+      "author": "Sun Tzu",
+      "text": "The supreme art of war is to subdue the enemy without fighting.",
+      "source": "The Art of War",
+      "topics": ["strategy", "victory", "efficiency", "power"]
+    },
+    {
+      "id": "st3",
+      "author": "Sun Tzu",
+      "text": "Know your enemy and know yourself and you can fight a hundred battles without disaster.",
+      "source": "The Art of War",
+      "topics": ["intelligence", "self-knowledge", "preparation", "victory"]
+    },
+    {
+      "id": "st4",
+      "author": "Sun Tzu",
+      "text": "In the midst of chaos, there is also opportunity.",
+      "source": "The Art of War",
+      "topics": ["chaos", "opportunity", "crisis", "advantage"]
+    },
+    {
+      "id": "st5",
+      "author": "Sun Tzu",
+      "text": "Appear weak when you are strong, and strong when you are weak.",
+      "source": "The Art of War",
+      "topics": ["deception", "perception", "strategy", "power"]
+    },
+    {
+      "id": "st6",
+      "author": "Sun Tzu",
+      "text": "The whole secret lies in confusing the enemy, so that he cannot fathom our real intent.",
+      "source": "The Art of War",
+      "topics": ["deception", "confusion", "strategy", "intent"]
+    },
+    {
+      "id": "st7",
+      "author": "Sun Tzu",
+      "text": "Speed is the essence of war. Take advantage of the enemy's unpreparedness.",
+      "source": "The Art of War",
+      "topics": ["speed", "timing", "advantage", "preparation"]
+    },
+    {
+      "id": "st8",
+      "author": "Sun Tzu",
+      "text": "Victorious warriors win first and then go to war, while defeated warriors go to war first and then seek to win.",
+      "source": "The Art of War",
+      "topics": ["preparation", "victory", "strategy", "planning"]
+    },
+    {
+      "id": "nm1",
+      "author": "Niccolò Machiavelli",
+      "text": "It is better to be feared than loved, if you cannot be both.",
+      "source": "The Prince",
+      "topics": ["power", "fear", "leadership", "respect"]
+    },
+    {
+      "id": "nm2",
+      "author": "Niccolò Machiavelli",
+      "text": "Never attempt to win by force what can be won by deception.",
+      "source": "The Prince",
+      "topics": ["deception", "force", "strategy", "efficiency"]
+    },
+    {
+      "id": "nm3",
+      "author": "Niccolò Machiavelli",
+      "text": "The first method for estimating the intelligence of a ruler is to look at the men he has around him.",
+      "source": "The Prince",
+      "topics": ["leadership", "team", "intelligence", "judgment"]
+    },
+    {
+      "id": "nm4",
+      "author": "Niccolò Machiavelli",
+      "text": "Men judge generally more by the eye than by the hand, for everyone can see and few can feel.",
+      "source": "The Prince",
+      "topics": ["perception", "appearance", "judgment", "power"]
+    },
+    {
+      "id": "nm5",
+      "author": "Niccolò Machiavelli",
+      "text": "There is no avoiding war; it can only be postponed to the advantage of others.",
+      "source": "The Prince",
+      "topics": ["war", "timing", "inevitability", "advantage"]
+    },
+    {
+      "id": "nm6",
+      "author": "Niccolò Machiavelli",
+      "text": "The lion cannot protect himself from traps, and the fox cannot defend himself from wolves. One must therefore be a fox to recognize traps, and a lion to frighten wolves.",
+      "source": "The Prince",
+      "topics": ["strategy", "adaptability", "strength", "cunning"]
+    },
+    {
+      "id": "ag1",
+      "author": "Andrew Grove",
+      "text": "Only the paranoid survive.",
+      "source": "Only the Paranoid Survive",
+      "topics": ["paranoia", "survival", "vigilance", "competition"]
+    },
+    {
+      "id": "ag2",
+      "author": "Andrew Grove",
+      "text": "A strategic inflection point is a time in the life of a business when its fundamentals are about to change.",
+      "source": "Only the Paranoid Survive",
+      "topics": ["inflection point", "change", "strategy", "disruption"]
+    },
+    {
+      "id": "ag3",
+      "author": "Andrew Grove",
+      "text": "Bad companies are destroyed by crisis. Good companies survive them. Great companies are improved by them.",
+      "source": "Only the Paranoid Survive",
+      "topics": ["crisis", "survival", "improvement", "greatness"]
+    },
+    {
+      "id": "ag4",
+      "author": "Andrew Grove",
+      "text": "Let chaos reign, then rein in chaos.",
+      "source": "Only the Paranoid Survive",
+      "topics": ["chaos", "control", "exploration", "commitment"]
+    },
+    {
+      "id": "ag5",
+      "author": "Andrew Grove",
+      "text": "You need to plan the way a fire department plans: It cannot anticipate where the next fire will be, so it has to shape an energetic and efficient team that is capable of responding to the unanticipated.",
+      "source": "High Output Management",
+      "topics": ["planning", "adaptability", "team", "response"]
+    },
+    {
+      "id": "bh1",
+      "author": "Ben Horowitz",
+      "text": "In peacetime, leaders must maximize and broaden the current opportunity. In wartime, a leader has to fight the enemy.",
+      "source": "The Hard Thing About Hard Things",
+      "topics": ["peacetime", "wartime", "leadership", "context"]
+    },
+    {
+      "id": "bh2",
+      "author": "Ben Horowitz",
+      "text": "Peacetime CEO knows that proper protocol leads to winning. Wartime CEO violates protocol in order to win.",
+      "source": "The Hard Thing About Hard Things",
+      "topics": ["peacetime", "wartime", "protocol", "winning"]
+    },
+    {
+      "id": "bh3",
+      "author": "Ben Horowitz",
+      "text": "As a startup CEO, I slept like a baby. I woke up every two hours and cried.",
+      "source": "The Hard Thing About Hard Things",
+      "topics": ["stress", "leadership", "reality", "startup"]
+    },
+    {
+      "id": "bh4",
+      "author": "Ben Horowitz",
+      "text": "There are no silver bullets, only lead bullets.",
+      "source": "The Hard Thing About Hard Things",
+      "topics": ["execution", "hard work", "solutions", "reality"]
+    },
+    {
+      "id": "bh5",
+      "author": "Ben Horowitz",
+      "text": "The hard thing isn't setting a big, hairy, audacious goal. The hard thing is laying people off when you miss the big goal.",
+      "source": "The Hard Thing About Hard Things",
+      "topics": ["hard things", "decisions", "leadership", "consequences"]
+    },
+    {
+      "id": "bh6",
+      "author": "Ben Horowitz",
+      "text": "Every time you make the hard, correct decision you become a bit more courageous, and every time you make the easy, wrong decision you become a bit more cowardly.",
+      "source": "The Hard Thing About Hard Things",
+      "topics": ["decisions", "courage", "character", "leadership"]
+    },
+    {
+      "id": "bh7",
+      "author": "Ben Horowitz",
+      "text": "Take care of the people, the products, and the profits—in that order.",
+      "source": "The Hard Thing About Hard Things",
+      "topics": ["priorities", "people", "products", "profits"]
+    },
+    {
+      "id": "le1",
+      "author": "Larry Ellison",
+      "text": "When you innovate, you've got to be prepared for everyone telling you you're nuts.",
+      "source": "Various interviews",
+      "topics": ["innovation", "conviction", "opposition", "courage"]
+    },
+    {
+      "id": "le2",
+      "author": "Larry Ellison",
+      "text": "I have had all of the disadvantages required for success.",
+      "source": "Various interviews",
+      "topics": ["adversity", "success", "hunger", "motivation"]
+    },
+    {
+      "id": "rg1",
+      "author": "Robert Greene",
+      "text": "Never outshine the master.",
+      "source": "The 48 Laws of Power",
+      "topics": ["power", "politics", "hierarchy", "survival"]
+    },
+    {
+      "id": "rg2",
+      "author": "Robert Greene",
+      "text": "Conceal your intentions.",
+      "source": "The 48 Laws of Power",
+      "topics": ["deception", "strategy", "secrecy", "power"]
+    },
+    {
+      "id": "rg3",
+      "author": "Robert Greene",
+      "text": "Always say less than necessary.",
+      "source": "The 48 Laws of Power",
+      "topics": ["communication", "power", "silence", "control"]
+    },
+    {
+      "id": "rg4",
+      "author": "Robert Greene",
+      "text": "So much depends on reputation—guard it with your life.",
+      "source": "The 48 Laws of Power",
+      "topics": ["reputation", "protection", "perception", "power"]
+    },
+    {
+      "id": "rg5",
+      "author": "Robert Greene",
+      "text": "Crush your enemy totally.",
+      "source": "The 48 Laws of Power",
+      "topics": ["enemies", "victory", "decisiveness", "power"]
+    },
+    {
+      "id": "rg6",
+      "author": "Robert Greene",
+      "text": "Use selective honesty and generosity to disarm your victim.",
+      "source": "The 48 Laws of Power",
+      "topics": ["honesty", "strategy", "disarmament", "tactics"]
+    },
+    {
+      "id": "mp1",
+      "author": "Michael Porter",
+      "text": "The essence of strategy is choosing what not to do.",
+      "source": "Competitive Strategy",
+      "topics": ["strategy", "focus", "decisions", "tradeoffs"]
+    },
+    {
+      "id": "mp2",
+      "author": "Michael Porter",
+      "text": "Competitive strategy is about being different. It means deliberately choosing a different set of activities to deliver a unique mix of value.",
+      "source": "Competitive Strategy",
+      "topics": ["differentiation", "strategy", "value", "competition"]
+    }
+  ],
+  "metadata": {
+    "advisor": "The Wartime General (Realist)",
+    "total_quotes": 36,
+    "authors": {
+      "Sun Tzu": 8,
+      "Niccolò Machiavelli": 6,
+      "Andrew Grove": 5,
+      "Ben Horowitz": 7,
+      "Larry Ellison": 2,
+      "Robert Greene": 6,
+      "Michael Porter": 2
+    },
+    "primary_sources": [
+      "The Art of War (Sun Tzu)",
+      "The Prince (Machiavelli)",
+      "Only the Paranoid Survive (Grove)",
+      "The Hard Thing About Hard Things (Horowitz)",
+      "The 48 Laws of Power (Greene)",
+      "Competitive Strategy (Porter)"
+    ],
+    "topics_covered": [
+      "warfare",
+      "deception",
+      "power dynamics",
+      "strategy",
+      "survival",
+      "competitive advantage",
+      "leadership in crisis",
+      "inflection points",
+      "leverage",
+      "winning"
+    ],
+    "last_updated": "2025-11-27"
+  }
+}

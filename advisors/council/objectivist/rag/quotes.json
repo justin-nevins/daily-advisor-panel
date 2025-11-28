@@ -1,0 +1,172 @@
+{
+  "quotes": [
+    {
+      "id": "pt1",
+      "author": "Peter Thiel",
+      "text": "Competition is for losers.",
+      "source": "Zero to One",
+      "topics": ["competition", "monopoly", "strategy"]
+    },
+    {
+      "id": "pt2",
+      "author": "Peter Thiel",
+      "text": "What important truth do very few people agree with you on?",
+      "source": "Zero to One",
+      "topics": ["contrarian", "truth", "consensus"]
+    },
+    {
+      "id": "pt3",
+      "author": "Peter Thiel",
+      "text": "The next Bill Gates will not build an operating system. The next Larry Page will not build a search engine. If you are copying these guys, you aren't learning from them.",
+      "source": "Zero to One",
+      "topics": ["innovation", "copying", "originality"]
+    },
+    {
+      "id": "pt4",
+      "author": "Peter Thiel",
+      "text": "Brilliant thinking is rare, but courage is in even shorter supply than genius.",
+      "source": "Zero to One",
+      "topics": ["courage", "genius", "action"]
+    },
+    {
+      "id": "pt5",
+      "author": "Peter Thiel",
+      "text": "A startup messed up at its foundation cannot be fixed.",
+      "source": "Zero to One",
+      "topics": ["foundation", "startups", "decisions"]
+    },
+    {
+      "id": "pt6",
+      "author": "Peter Thiel",
+      "text": "The most contrarian thing of all is not to oppose the crowd but to think for yourself.",
+      "source": "Zero to One",
+      "topics": ["contrarian", "thinking", "independence"]
+    },
+    {
+      "id": "ar1",
+      "author": "Ayn Rand",
+      "text": "I swear by my life and my love of it that I will never live for the sake of another man, nor ask another man to live for mine.",
+      "source": "Atlas Shrugged",
+      "topics": ["individualism", "self-reliance", "morality"]
+    },
+    {
+      "id": "ar2",
+      "author": "Ayn Rand",
+      "text": "The question isn't who is going to let me; it's who is going to stop me.",
+      "source": "The Fountainhead",
+      "topics": ["permission", "action", "determination"]
+    },
+    {
+      "id": "ar3",
+      "author": "Ayn Rand",
+      "text": "The man who does not value himself, cannot value anything or anyone.",
+      "source": "The Virtue of Selfishness",
+      "topics": ["self-worth", "values", "individualism"]
+    },
+    {
+      "id": "ar4",
+      "author": "Ayn Rand",
+      "text": "A creative man is motivated by the desire to achieve, not by the desire to beat others.",
+      "source": "The Fountainhead",
+      "topics": ["creativity", "achievement", "competition"]
+    },
+    {
+      "id": "ar5",
+      "author": "Ayn Rand",
+      "text": "The hardest thing to explain is the glaringly evident which everybody has decided not to see.",
+      "source": "The Fountainhead",
+      "topics": ["truth", "perception", "contrarian"]
+    },
+    {
+      "id": "ar6",
+      "author": "Ayn Rand",
+      "text": "Throughout the centuries there were men who took first steps down new roads armed with nothing but their own vision.",
+      "source": "The Fountainhead",
+      "topics": ["vision", "pioneers", "innovation"]
+    },
+    {
+      "id": "ar7",
+      "author": "Ayn Rand",
+      "text": "The ladder of success is best climbed by stepping on the rungs of opportunity.",
+      "source": "Atlas Shrugged",
+      "topics": ["success", "opportunity", "ambition"]
+    },
+    {
+      "id": "ar8",
+      "author": "Ayn Rand",
+      "text": "Do not let your fire go out, spark by irreplaceable spark.",
+      "source": "Atlas Shrugged",
+      "topics": ["passion", "persistence", "fire"]
+    },
+    {
+      "id": "ar9",
+      "author": "Ayn Rand",
+      "text": "Money is only a tool. It will take you wherever you wish, but it will not replace you as the driver.",
+      "source": "Atlas Shrugged",
+      "topics": ["money", "agency", "tools"]
+    },
+    {
+      "id": "ar10",
+      "author": "Ayn Rand",
+      "text": "If you don't know, the thing to do is not to get scared, but to learn.",
+      "source": "Atlas Shrugged",
+      "topics": ["learning", "fear", "knowledge"]
+    },
+    {
+      "id": "si1",
+      "author": "James Dale Davidson",
+      "text": "The capacity to master resources will be dispersed so widely that the nation-state will lose its capacity to extract tribute.",
+      "source": "The Sovereign Individual",
+      "topics": ["sovereignty", "technology", "autonomy"]
+    },
+    {
+      "id": "si2",
+      "author": "James Dale Davidson",
+      "text": "Information societies will reward the gifted and hardworking and push aside those who are less capable.",
+      "source": "The Sovereign Individual",
+      "topics": ["meritocracy", "capability", "information age"]
+    },
+    {
+      "id": "tk1",
+      "author": "Travis Kalanick",
+      "text": "Fear is the disease. Hustle is the antidote.",
+      "source": "Interview",
+      "topics": ["fear", "hustle", "action"]
+    },
+    {
+      "id": "tk2",
+      "author": "Travis Kalanick",
+      "text": "I like to find problems that are worth solving and that I think I can solve. When you add those two things together, it leads to some irrational decisions.",
+      "source": "Interview",
+      "topics": ["problems", "conviction", "decisions"]
+    }
+  ],
+  "metadata": {
+    "advisor": "The Prime Mover (Objectivist)",
+    "total_quotes": 20,
+    "authors": {
+      "Peter Thiel": 6,
+      "Ayn Rand": 10,
+      "James Dale Davidson": 2,
+      "Travis Kalanick": 2
+    },
+    "primary_sources": [
+      "Zero to One (Peter Thiel)",
+      "Atlas Shrugged (Ayn Rand)",
+      "The Fountainhead (Ayn Rand)",
+      "The Sovereign Individual (Davidson)",
+      "The Virtue of Selfishness (Ayn Rand)"
+    ],
+    "topics_covered": [
+      "competition",
+      "monopoly",
+      "contrarian thinking",
+      "individualism",
+      "vision",
+      "innovation",
+      "morality of profit",
+      "autonomy"
+    ],
+    "last_updated": "2025-11-27"
+  }
+}

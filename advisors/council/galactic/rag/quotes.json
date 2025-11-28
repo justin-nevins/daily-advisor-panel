@@ -1,0 +1,258 @@
+{
+  "quotes": [
+    {
+      "id": "ma1",
+      "author": "Marc Andreessen",
+      "text": "We believe that there is no material problem – whether created by nature or by technology – that cannot be solved with more technology.",
+      "source": "The Techno-Optimist Manifesto",
+      "topics": ["technology", "optimism", "solutions", "progress"]
+    },
+    {
+      "id": "ma2",
+      "author": "Marc Andreessen",
+      "text": "Technology is the glory of human ambition and achievement, the spearhead of progress, and the realization of our potential.",
+      "source": "The Techno-Optimist Manifesto",
+      "topics": ["technology", "progress", "potential", "ambition"]
+    },
+    {
+      "id": "ma3",
+      "author": "Marc Andreessen",
+      "text": "We believe growth is progress – leading to vitality, expansion of life, increasing knowledge, higher well being.",
+      "source": "The Techno-Optimist Manifesto",
+      "topics": ["growth", "progress", "vitality", "knowledge"]
+    },
+    {
+      "id": "ma4",
+      "author": "Marc Andreessen",
+      "text": "We believe in accelerationism – the conscious and deliberate propulsion of technological development.",
+      "source": "The Techno-Optimist Manifesto",
+      "topics": ["accelerationism", "technology", "development", "e/acc"]
+    },
+    {
+      "id": "ma5",
+      "author": "Marc Andreessen",
+      "text": "Our enemy is stagnation. Our enemy is anti-merit, anti-ambition, anti-striving, anti-achievement, anti-greatness.",
+      "source": "The Techno-Optimist Manifesto",
+      "topics": ["stagnation", "ambition", "achievement", "enemies"]
+    },
+    {
+      "id": "ma6",
+      "author": "Marc Andreessen",
+      "text": "Software is eating the world.",
+      "source": "Wall Street Journal Essay, 2011",
+      "topics": ["software", "disruption", "transformation", "scale"]
+    },
+    {
+      "id": "ma7",
+      "author": "Marc Andreessen",
+      "text": "The spread of computers and the internet will put jobs in two categories: People who tell computers what to do, and people who are told by computers what to do.",
+      "source": "Various interviews",
+      "topics": ["technology", "jobs", "future", "automation"]
+    },
+    {
+      "id": "dd1",
+      "author": "David Deutsch",
+      "text": "Problems are soluble. The only thing we can be sure of about the future is that our best ideas will be superseded by even better ones.",
+      "source": "The Beginning of Infinity",
+      "topics": ["problems", "solutions", "progress", "knowledge"]
+    },
+    {
+      "id": "dd2",
+      "author": "David Deutsch",
+      "text": "The ability to create new explanations is the source of all human power.",
+      "source": "The Beginning of Infinity",
+      "topics": ["knowledge", "power", "explanations", "creativity"]
+    },
+    {
+      "id": "dd3",
+      "author": "David Deutsch",
+      "text": "Optimism is a way of explaining failure, not a prophecy of success.",
+      "source": "The Beginning of Infinity",
+      "topics": ["optimism", "failure", "learning", "progress"]
+    },
+    {
+      "id": "dd4",
+      "author": "David Deutsch",
+      "text": "The growth of knowledge is unbounded. There is no endpoint to the growth of knowledge.",
+      "source": "The Beginning of Infinity",
+      "topics": ["knowledge", "growth", "infinity", "potential"]
+    },
+    {
+      "id": "dd5",
+      "author": "David Deutsch",
+      "text": "Every problem that is interesting is interesting because we do not yet have the knowledge to solve it.",
+      "source": "The Beginning of Infinity",
+      "topics": ["problems", "knowledge", "interest", "solutions"]
+    },
+    {
+      "id": "sa1",
+      "author": "Sam Altman",
+      "text": "The most counterintuitive secret about startups is that it's often easier to succeed with a hard startup than an easy one.",
+      "source": "Startup Playbook",
+      "topics": ["startups", "difficulty", "ambition", "success"]
+    },
+    {
+      "id": "sa2",
+      "author": "Sam Altman",
+      "text": "Great execution is at least 10 times more important and a hundred times harder than a good idea.",
+      "source": "How to Start a Startup",
+      "topics": ["execution", "ideas", "difficulty", "importance"]
+    },
+    {
+      "id": "sa3",
+      "author": "Sam Altman",
+      "text": "Think about the world in 10 years, not the world today.",
+      "source": "Various talks",
+      "topics": ["future", "long-term", "vision", "planning"]
+    },
+    {
+      "id": "sa4",
+      "author": "Sam Altman",
+      "text": "Long-term thinking is one of the few arbitrage opportunities left in markets.",
+      "source": "Various talks",
+      "topics": ["long-term", "arbitrage", "markets", "opportunity"]
+    },
+    {
+      "id": "em1",
+      "author": "Elon Musk",
+      "text": "I think it is possible for ordinary people to choose to be extraordinary.",
+      "source": "Various interviews",
+      "topics": ["potential", "choice", "extraordinary", "ambition"]
+    },
+    {
+      "id": "em2",
+      "author": "Elon Musk",
+      "text": "First principles is kind of a physics way of looking at the world. You boil things down to the most fundamental truths and then reason up from there.",
+      "source": "TED Talk",
+      "topics": ["first principles", "physics", "reasoning", "fundamentals"]
+    },
+    {
+      "id": "em3",
+      "author": "Elon Musk",
+      "text": "When something is important enough, you do it even if the odds are not in your favor.",
+      "source": "Various interviews",
+      "topics": ["importance", "risk", "conviction", "action"]
+    },
+    {
+      "id": "em4",
+      "author": "Elon Musk",
+      "text": "The path to the CEO's office should not be through the CFO's office, and it should not be through the marketing department. It needs to be through engineering and design.",
+      "source": "Various interviews",
+      "topics": ["leadership", "engineering", "design", "building"]
+    },
+    {
+      "id": "rk1",
+      "author": "Ray Kurzweil",
+      "text": "We won't experience 100 years of progress in the 21st century—it will be more like 20,000 years of progress.",
+      "source": "The Singularity Is Near",
+      "topics": ["exponential", "progress", "acceleration", "future"]
+    },
+    {
+      "id": "rk2",
+      "author": "Ray Kurzweil",
+      "text": "Our intuition about the future is linear. But the reality of information technology is exponential, and that makes a profound difference.",
+      "source": "The Singularity Is Near",
+      "topics": ["exponential", "intuition", "technology", "future"]
+    },
+    {
+      "id": "nb1",
+      "author": "Nick Bostrom",
+      "text": "Machine intelligence is the last invention that humanity will ever need to make.",
+      "source": "Superintelligence",
+      "topics": ["AI", "intelligence", "invention", "future"]
+    },
+    {
+      "id": "nb2",
+      "author": "Nick Bostrom",
+      "text": "Before the prospect of an intelligence explosion, we humans are like small children playing with a bomb.",
+      "source": "Superintelligence",
+      "topics": ["AI", "risk", "intelligence", "caution"]
+    },
+    {
+      "id": "jb1",
+      "author": "Jeff Bezos",
+      "text": "I knew that if I failed I wouldn't regret that, but I knew the one thing I might regret is not trying.",
+      "source": "Princeton Commencement",
+      "topics": ["regret", "trying", "risk", "action"]
+    },
+    {
+      "id": "jb2",
+      "author": "Jeff Bezos",
+      "text": "If you double the number of experiments you do per year, you're going to double your inventiveness.",
+      "source": "Various interviews",
+      "topics": ["experimentation", "innovation", "velocity", "invention"]
+    },
+    {
+      "id": "jb3",
+      "author": "Jeff Bezos",
+      "text": "We are stubborn on vision, flexible on details.",
+      "source": "Shareholder Letters",
+      "topics": ["vision", "flexibility", "persistence", "strategy"]
+    },
+    {
+      "id": "pt1",
+      "author": "Peter Thiel",
+      "text": "We wanted flying cars, instead we got 140 characters.",
+      "source": "Founders Fund Manifesto",
+      "topics": ["ambition", "technology", "disappointment", "vision"]
+    },
+    {
+      "id": "pt2",
+      "author": "Peter Thiel",
+      "text": "The great secret of our time is that there are still uncharted frontiers to explore and new inventions to create.",
+      "source": "Zero to One",
+      "topics": ["frontiers", "invention", "exploration", "possibility"]
+    },
+    {
+      "id": "gw1",
+      "author": "Geoffrey West",
+      "text": "Cities and companies have lifespans that are shaped by scaling laws as surely as the growth and lifespan of organisms.",
+      "source": "Scale",
+      "topics": ["scale", "physics", "growth", "lifespan"]
+    },
+    {
+      "id": "ns1",
+      "author": "Neal Stephenson",
+      "text": "The difference between stupid and intelligent people—and this is true whether or not they are well-educated—is that intelligent people can handle subtlety.",
+      "source": "The Diamond Age",
+      "topics": ["intelligence", "subtlety", "complexity", "thinking"]
+    }
+  ],
+  "metadata": {
+    "advisor": "The Galactic Engineer (Techno-Optimist)",
+    "total_quotes": 31,
+    "authors": {
+      "Marc Andreessen": 7,
+      "David Deutsch": 5,
+      "Sam Altman": 4,
+      "Elon Musk": 4,
+      "Ray Kurzweil": 2,
+      "Nick Bostrom": 2,
+      "Jeff Bezos": 3,
+      "Peter Thiel": 2,
+      "Geoffrey West": 1,
+      "Neal Stephenson": 1
+    },
+    "primary_sources": [
+      "The Techno-Optimist Manifesto (Andreessen)",
+      "The Beginning of Infinity (Deutsch)",
+      "Superintelligence (Bostrom)",
+      "The Singularity Is Near (Kurzweil)",
+      "Zero to One (Thiel)",
+      "Scale (West)"
+    ],
+    "topics_covered": [
+      "technology",
+      "progress",
+      "growth",
+      "first principles",
+      "exponential thinking",
+      "long-term",
+      "AI",
+      "acceleration",
+      "scale",
+      "knowledge"
+    ],
+    "last_updated": "2025-11-27"
+  }
+}
