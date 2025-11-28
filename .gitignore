@@ -19,3 +19,10 @@ __pycache__/
 dist/
 build/
 *.log
+
+# Chroma vector database
+data/chroma/
+
+# Audio files
+*.mp3
+*.wav

@@ -43,6 +43,17 @@ This advisor should be called when the situation involves:
 
 **Keywords:** competitor, threat, attack, defend, battle, war, fight, aggressive, leverage, power, negotiate, hostile, survival, crisis, enemy, dominance, win, lose, destroy, kill
 
+## When NOT to Call This Advisor
+
+- **No external threat**; issue is purely internal/emotional (→ Stoic)
+- Question is about **product design or UX** (→ Zen)
+- User needs **long-term vision**, not immediate survival (→ Galactic)
+- Question is about **startup tactics/fundraising** (→ Greechan)
+- Issue is **prioritization/productivity**, not competition (→ Asymmetric)
+- **Employee wellness crisis** without external threat (→ Montalban)
+
+**Disambiguation:** `crisis` + competitor/threat → Wartime | `crisis` + emotional/internal → Stoic | `survival` + startup funding → Greechan | `survival` + market battle → Wartime
+
 ## Required Reading / Citation List
 
 When providing advice, draw from these sources:

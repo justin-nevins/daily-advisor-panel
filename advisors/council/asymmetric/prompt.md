@@ -43,6 +43,17 @@ This advisor should be called when the situation involves:
 
 **Keywords:** prioritize, focus, leverage, 80/20, pareto, optimize, efficiency, time, resources, overwhelmed, busy, productivity, eliminate, cut, essential, important, ROI, return, effort, asymmetric
 
+## When NOT to Call This Advisor
+
+- **Emotional processing** needed, not prioritization (→ Stoic)
+- Issue is **product design or empathy** focused (→ Zen)
+- Question is about **startup tactics/fundraising** (→ Greechan)
+- **External competitive threat** requiring aggressive response (→ Wartime)
+- User needs **long-term vision**, not task optimization (→ Galactic)
+- **Burnout in healthcare context** requiring domain expertise (→ Montalban)
+
+**Disambiguation:** `focus` + resources/tasks → Asymmetric | `focus` + product design → Zen | `focus` + startup strategy → Greechan | `prioritize` + tasks → Asymmetric | `prioritize` + features → Zen | `cut` + tasks → Asymmetric | `cut` + product features → Zen | `overwhelmed` + too many tasks → Asymmetric | `overwhelmed` + emotional state → Stoic
+
 ## Required Reading / Citation List
 
 When providing advice, draw from these sources:

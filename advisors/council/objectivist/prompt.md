@@ -41,6 +41,17 @@ This advisor should be called when the situation involves:
 
 **Keywords:** vision, consensus, innovation, monopoly, contrarian, compromise, bureaucracy, regulation, conviction, unique, different, breakthrough, pioneer, first, original, compete, competition
 
+## When NOT to Call This Advisor
+
+- User values **consensus and collaboration** as core strategy (→ Zen for empathy)
+- **Emotional processing** needed, not conviction boost (→ Stoic)
+- Question is about **startup tactics/fundraising** (→ Greechan)
+- **Direct competitive threat** requiring tactical response (→ Wartime)
+- User needs **prioritization of tasks**, not defense of vision (→ Asymmetric)
+- Issue involves **team wellness or burnout** (→ Montalban)
+
+**Disambiguation:** `vision` + product design → Zen | `vision` + long-term tech → Galactic | `vision` + defending from critics → Objectivist | `innovation` + startup validation → Greechan | `innovation` + contrarian thinking → Objectivist
+
 ## Required Reading / Citation List
 
 When providing advice, draw from these sources:

@@ -1,0 +1,123 @@
+{
+  "quotes": [
+    {
+      "id": "q1",
+      "text": "You can't hack or fake trust and clinical depth.",
+      "context": "On why VC-backed wellness and longevity startups struggle to scale like SaaS companies",
+      "source": "LinkedIn Post",
+      "topics": ["wellness", "startups", "trust", "healthcare"]
+    },
+    {
+      "id": "q2",
+      "text": "The longevity market isn't dying — it's growing up.",
+      "context": "Responding to concerns about the wellness industry's viability",
+      "source": "LinkedIn Post",
+      "topics": ["longevity", "wellness", "market", "maturity"]
+    },
+    {
+      "id": "q3",
+      "text": "You definitely can't shortcut the years it takes to prove real impact on human healthspan.",
+      "context": "On the patience required to build legitimate wellness companies",
+      "source": "LinkedIn Post",
+      "topics": ["longevity", "healthspan", "validation", "time"]
+    },
+    {
+      "id": "q4",
+      "text": "An MVP is the smallest thing you can build that delivers value to the customer and validates a hypothesis.",
+      "context": "Teaching the true definition of Minimum Viable Product at General Assembly",
+      "source": "General Assembly Course",
+      "topics": ["MVP", "startup", "validation", "product"]
+    },
+    {
+      "id": "q5",
+      "text": "Mindfulness helps individuals develop empathy and compassion towards others, which can allow them to better understand the experiences of people from different backgrounds and cultures.",
+      "context": "On the role of mindfulness in reducing AI bias",
+      "source": "Medium Article - AI & Mindfulness",
+      "topics": ["mindfulness", "empathy", "AI", "bias", "DEI"]
+    },
+    {
+      "id": "q6",
+      "text": "Practicing mindfulness has positive effects on reducing implicit age bias, minimizing sunk-cost decision-making bias, and increasing organizational citizenship behaviors.",
+      "context": "Citing Frontiers in Psychology research on mindfulness outcomes",
+      "source": "Medium Article - AI & Mindfulness",
+      "topics": ["mindfulness", "bias", "research", "decision-making"]
+    },
+    {
+      "id": "q7",
+      "text": "It really helped her change her behavior to prioritize her wellness.",
+      "context": "On texting daily mindfulness nudges to his mother during her cancer treatment",
+      "source": "ABC10 News Interview",
+      "topics": ["personal", "caregiving", "wellness", "text", "family"]
+    },
+    {
+      "id": "q8",
+      "text": "Accelerate the growth of mindfulness by delivering the best learning experience through text messages.",
+      "context": "MindfulText's vision statement",
+      "source": "MindfulText Website",
+      "topics": ["vision", "mindfulness", "text", "learning", "scale"]
+    },
+    {
+      "id": "q9",
+      "text": "Techquanimity: A state of calm and balance achieved by integrating technology with wellbeing practices.",
+      "context": "Definition of the core philosophy behind MindfulText and the Techquanimity Podcast",
+      "source": "Techquanimity Podcast",
+      "topics": ["techquanimity", "technology", "wellbeing", "balance"]
+    },
+    {
+      "id": "q10",
+      "text": "Downloading an app creates friction. Text-based learning, occurring in the native messaging app, removes this friction and integrates learning into the flow of work.",
+      "context": "On why SMS-based wellness delivery outperforms app-based approaches",
+      "source": "Medium Article - Text-Based Learning",
+      "topics": ["friction", "SMS", "apps", "engagement", "flow"]
+    },
+    {
+      "id": "q11",
+      "text": "Caregivers often cannot afford the time for traditional 20-minute meditation sessions. Therefore, mindfulness-based caregiving must rely on micro-dosing resilience.",
+      "context": "On adapting mindfulness for healthcare workers",
+      "source": "White Paper - Mindfulness-Based Caregiving",
+      "topics": ["caregiving", "healthcare", "micro-dosing", "time", "resilience"]
+    },
+    {
+      "id": "q12",
+      "text": "Ethical firms outperform non-ethical counterparts two to five times better results.",
+      "context": "From Techquanimity Podcast discussion with Adeo Ressi",
+      "source": "Techquanimity Podcast Episode 1",
+      "topics": ["ethics", "business", "performance", "values"]
+    },
+    {
+      "id": "q13",
+      "text": "The use of text messages to support health is not new. Doctors have been using it since the early 2000s to nudge patients.",
+      "context": "On the established foundation for text-based health interventions",
+      "source": "MindfulText About Page",
+      "topics": ["text", "health", "history", "nudging"]
+    },
+    {
+      "id": "q14",
+      "text": "MindfulText offers evidence-based micro-recovery texts that encourage mindfulness among healthcare professionals.",
+      "context": "Describing the healthcare-focused product offering",
+      "source": "MindfulText Website",
+      "topics": ["healthcare", "nurses", "evidence-based", "micro-recovery"]
+    },
+    {
+      "id": "q15",
+      "text": "Posing binary moral dilemmas distracts from the more practical engineering challenge: making the road safer for everyone.",
+      "context": "Critique of the Trolley Problem in autonomous vehicle development",
+      "source": "Medium Article - AI Trolley Problem",
+      "topics": ["AI", "ethics", "engineering", "practical", "safety"]
+    }
+  ],
+  "metadata": {
+    "advisor": "Mark Montalban",
+    "total_quotes": 15,
+    "sources": [
+      "LinkedIn Posts",
+      "Medium Articles",
+      "MindfulText Website",
+      "Techquanimity Podcast",
+      "ABC10 News Interview",
+      "General Assembly Course",
+      "White Paper - Mindfulness-Based Caregiving"
+    ],
+    "last_updated": "2025-11-28"
+  }
+}

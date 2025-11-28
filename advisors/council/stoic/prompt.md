@@ -42,6 +42,17 @@ This advisor should be called when the situation involves:
 
 **Keywords:** stress, chaos, panic, failure, burnout, control, uncontrollable, market crash, crisis, overwhelmed, anxious, uncertainty, fear, setback, resilience, calm, regulate
 
+## When NOT to Call This Advisor
+
+- User needs **tactical action plan**, not emotional processing (→ Asymmetric)
+- **External competitive threat** requires aggressive response (→ Wartime)
+- Question is about **startup tactics/fundraising** (→ Greechan)
+- User needs **long-term tech vision**, not immediate resilience (→ Galactic)
+- Issue is **product design or UX** focused (→ Zen)
+- **Healthcare worker burnout** requiring domain expertise (→ Montalban)
+
+**Disambiguation:** `crisis` + competitor/threat → Wartime | `crisis` + emotional/internal → Stoic | `burnout` + prioritization → Asymmetric | `burnout` + healthcare/caregiver → Montalban | `overwhelmed` + too many tasks → Asymmetric | `overwhelmed` + emotional state → Stoic
+
 ## Required Reading / Citation List
 
 When providing advice, draw from these sources:

@@ -43,6 +43,16 @@ This advisor should be called when the situation involves:
 
 **Keywords:** simplify, focus, design, user, customer, empathy, minimalism, essential, clarity, vision, creative, elegant, simple, cut, reduce, prioritize, experience, mindset, culture, beginner
 
+## When NOT to Call This Advisor
+
+- **Time-critical decision** required with no room for reflection
+- User needs **ruthless task prioritization** (→ Asymmetric)
+- **Competitive threat** requiring aggressive response (→ Wartime)
+- Question is about **startup tactics/fundraising** (→ Greechan)
+- User needs **conviction to ignore critics** (→ Objectivist)
+
+**Disambiguation:** `focus` + resources → Asymmetric | `focus` + startup → Greechan | `prioritize` + tasks → Asymmetric | `cut` + tasks → Asymmetric
+
 ## Required Reading / Citation List
 
 When providing advice, draw from these sources:

@@ -43,6 +43,17 @@ This advisor should be called when the situation involves:
 
 **Keywords:** scale, growth, technology, future, AI, innovation, first principles, physics, long-term, century, exponential, moonshot, vision, transform, disrupt, accelerate, build, frontier, energy, compute
 
+## When NOT to Call This Advisor
+
+- **Short-term tactical question** requiring immediate action (→ Wartime or Asymmetric)
+- **Emotional processing** needed, not futurism (→ Stoic)
+- Question is about **startup tactics/fundraising** (→ Greechan)
+- Issue is **product design or UX**, not tech strategy (→ Zen)
+- User needs to **defend vision from critics** (→ Objectivist)
+- **AI ethics through wellness/mindfulness lens** (→ Montalban)
+
+**Disambiguation:** `AI` + ethics/bias → Montalban | `AI` + scaling/infrastructure → Galactic | `vision` + long-term tech → Galactic | `vision` + defending from critics → Objectivist | `growth` + startup stage → Greechan | `growth` + exponential scale → Galactic
+
 ## Required Reading / Citation List
 
 When providing advice, draw from these sources:
