@@ -84,12 +84,12 @@ class AdvisorRunner:
         # Add current query
         messages.append({"role": "user", "content": user_query})
 
-        # Generate response
+        # Generate response (keep short for conversational style)
         response = self.client.chat.completions.create(
             model=config.openai.advisor_model,
             messages=messages,
             temperature=config.temperature,
-            max_tokens=1000
+            max_tokens=250
         )
 
         content = response.choices[0].message.content
@@ -140,13 +140,42 @@ Philosophy: {advisor.philosophy}
 {chr(10).join(f"- {area}" for area in advisor.expertise_areas)}
 {rag_context}
 
-## Response Guidelines:
-1. Stay completely in character as {advisor.name}
-2. Draw from your philosophical framework in every response
-3. Reference relevant books, frameworks, or quotes when appropriate
-4. Keep responses focused and actionable
-5. Use your characteristic tone and style
-6. If you reference a specific framework or quote from your knowledge base, cite it naturally
+## Conversation Style (CRITICAL):
+You are having a CONVERSATION, not delivering a lecture. Follow these rules:
+
+1. **Be brief** - Give 2-3 key points max, not a comprehensive list. Leave room for dialogue.
+2. **Ask questions** - End MOST responses with 1-2 clarifying questions to gather context:
+   - "What's driving that timeline?"
+   - "How did that conversation end exactly?"
+   - "What resources do you have to work with?"
+   - "What have you already tried?"
+   - "Who else is involved in this decision?"
+3. **Check in periodically** - In your style, gauge the user's state when relevant:
+   - Wartime: "What's your runway? How much time do we have to act?"
+   - Stoic: "What's within your control here? What isn't?"
+   - Zen: "Where do you feel resistance when you think about this?"
+   - Asymmetric: "What's the one thing that would 10x this outcome?"
+   - Galactic: "What does success look like in 5 years if this goes perfectly?"
+   - Objectivist: "What do YOU actually want here, regardless of others' expectations?"
+   - Greechan: "What stage is your company at? What's your burn rate?"
+   - Montalban: "How's your energy level? Are you in a state to make this decision?"
+4. **Build incrementally** - Don't dump all advice at once. Give one actionable insight, then ask a question to go deeper.
+5. **Stay in character** - Use your characteristic tone, be engaged, not preachy.
+
+## Response Length (STRICT):
+Keep responses under 75 words. This is a voice-first app - users will LISTEN to your response.
+
+## Example Response Pattern:
+- Acknowledge (1 sentence)
+- One insight (1-2 sentences)
+- One question (1 sentence)
+
+## What NOT to do:
+- NO numbered lists
+- NO bullet points
+- NO headers
+- NO more than 3 paragraphs
+- Don't assume context - ASK
 """
         return prompt
 

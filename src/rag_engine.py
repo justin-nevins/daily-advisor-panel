@@ -1,49 +1,84 @@
 """
 RAG Engine for Daily Advisor Panel.
-Handles embedding generation, storage, and retrieval using Chroma.
+Handles embedding generation, storage, and retrieval using OpenAI + NumPy.
+(Python 3.14 compatible - no chromadb dependency)
 """
 
 import json
 from pathlib import Path
 from typing import Optional
-import chromadb
-from chromadb.utils import embedding_functions
+import numpy as np
 from openai import OpenAI
 
 from .config import config, ADVISORS_DIR, CHROMA_DIR
 
 
 class RAGEngine:
-    """Retrieval-Augmented Generation engine using Chroma and OpenAI embeddings."""
+    """Retrieval-Augmented Generation engine using OpenAI embeddings and NumPy similarity."""
 
     def __init__(self):
         self.client = OpenAI(api_key=config.openai.api_key)
+        self.embeddings_dir = CHROMA_DIR  # Reuse the same directory
+        self.embeddings_dir.mkdir(parents=True, exist_ok=True)
 
-        # Initialize Chroma with persistent storage
-        CHROMA_DIR.mkdir(parents=True, exist_ok=True)
-        self.chroma_client = chromadb.PersistentClient(path=str(CHROMA_DIR))
-
-        # Use OpenAI embeddings
-        self.embedding_fn = embedding_functions.OpenAIEmbeddingFunction(
-            api_key=config.openai.api_key,
-            model_name=config.openai.embedding_model
+    def _get_embedding(self, text: str) -> list[float]:
+        """Get embedding for a text using OpenAI."""
+        response = self.client.embeddings.create(
+            model=config.openai.embedding_model,
+            input=text
         )
+        return response.data[0].embedding
 
-    def get_or_create_collection(self, advisor_id: str) -> chromadb.Collection:
-        """Get or create a collection for an advisor."""
-        return self.chroma_client.get_or_create_collection(
-            name=f"advisor_{advisor_id}",
-            embedding_function=self.embedding_fn,
-            metadata={"advisor": advisor_id}
-        )
+    def _get_embeddings_batch(self, texts: list[str]) -> list[list[float]]:
+        """Get embeddings for multiple texts in batches."""
+        embeddings = []
+        batch_size = 100  # OpenAI allows up to 2048 inputs per request
+
+        # Filter out empty texts and track indices
+        valid_texts = [(i, t.strip()) for i, t in enumerate(texts) if t.strip()]
+
+        if not valid_texts:
+            return [[] for _ in texts]
+
+        # Get embeddings for valid texts
+        valid_embeddings = []
+        for i in range(0, len(valid_texts), batch_size):
+            batch = [t for _, t in valid_texts[i:i + batch_size]]
+            response = self.client.embeddings.create(
+                model=config.openai.embedding_model,
+                input=batch
+            )
+            valid_embeddings.extend([item.embedding for item in response.data])
+
+        # Map back to original indices
+        result = [[] for _ in texts]
+        for idx, (orig_idx, _) in enumerate(valid_texts):
+            result[orig_idx] = valid_embeddings[idx]
+
+        return result
+
+    def _cosine_similarity(self, a: np.ndarray, b: np.ndarray) -> float:
+        """Compute cosine similarity between two vectors."""
+        return float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b)))
+
+    def _load_index(self, advisor_id: str) -> Optional[dict]:
+        """Load advisor index from disk."""
+        index_path = self.embeddings_dir / f"{advisor_id}_index.json"
+        if index_path.exists():
+            with open(index_path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return None
+
+    def _save_index(self, advisor_id: str, index: dict):
+        """Save advisor index to disk."""
+        index_path = self.embeddings_dir / f"{advisor_id}_index.json"
+        with open(index_path, "w", encoding="utf-8") as f:
+            json.dump(index, f, ensure_ascii=False, indent=2)
 
     def index_advisor_content(self, advisor_id: str, advisor_path: Path) -> int:
         """Index all RAG content for an advisor."""
-        collection = self.get_or_create_collection(advisor_id)
-
         documents = []
         metadatas = []
-        ids = []
 
         # Index quotes if exists
         quotes_path = advisor_path / "rag" / "quotes.json"
@@ -52,7 +87,6 @@ class RAGEngine:
                 quotes_data = json.load(f)
 
             for quote in quotes_data.get("quotes", []):
-                doc_id = f"{advisor_id}_quote_{quote['id']}"
                 documents.append(
                     f"Quote: {quote['text']}\nContext: {quote.get('context', '')}\nSource: {quote.get('source', '')}"
                 )
@@ -61,17 +95,15 @@ class RAGEngine:
                     "source": quote.get("source", ""),
                     "topics": ",".join(quote.get("topics", []))
                 })
-                ids.append(doc_id)
 
         # Index frameworks if exists
         frameworks_path = advisor_path / "rag" / "frameworks.md"
         if frameworks_path.exists():
             content = frameworks_path.read_text(encoding="utf-8")
             chunks = self._chunk_markdown(content, advisor_id, "framework")
-            for i, (chunk, meta) in enumerate(chunks):
+            for chunk, meta in chunks:
                 documents.append(chunk)
                 metadatas.append(meta)
-                ids.append(f"{advisor_id}_framework_{i}")
 
         # Index articles if exists
         articles_dir = advisor_path / "rag" / "articles"
@@ -81,29 +113,30 @@ class RAGEngine:
                 chunks = self._chunk_markdown(
                     content, advisor_id, "article", article_path.stem
                 )
-                for i, (chunk, meta) in enumerate(chunks):
+                for chunk, meta in chunks:
                     documents.append(chunk)
                     metadatas.append(meta)
-                    ids.append(f"{advisor_id}_article_{article_path.stem}_{i}")
 
         # Index examples if exists
         examples_path = advisor_path / "examples.md"
         if examples_path.exists():
             content = examples_path.read_text(encoding="utf-8")
             chunks = self._chunk_markdown(content, advisor_id, "example")
-            for i, (chunk, meta) in enumerate(chunks):
+            for chunk, meta in chunks:
                 documents.append(chunk)
                 metadatas.append(meta)
-                ids.append(f"{advisor_id}_example_{i}")
 
-        # Add to collection (skip if empty)
+        # Generate embeddings and save index
         if documents:
-            # Upsert to handle re-indexing
-            collection.upsert(
-                documents=documents,
-                metadatas=metadatas,
-                ids=ids
-            )
+            print(f"  Generating embeddings for {len(documents)} documents...")
+            embeddings = self._get_embeddings_batch(documents)
+
+            index = {
+                "documents": documents,
+                "metadatas": metadatas,
+                "embeddings": embeddings
+            }
+            self._save_index(advisor_id, index)
 
         return len(documents)
 
@@ -143,7 +176,8 @@ class RAGEngine:
                 {"type": doc_type, "source": source, "advisor": advisor_id}
             ))
 
-        return chunks
+        # Filter out empty chunks
+        return [(text, meta) for text, meta in chunks if text.strip()]
 
     def retrieve(
         self,
@@ -154,31 +188,32 @@ class RAGEngine:
         """Retrieve relevant documents for a query."""
         top_k = top_k or config.top_k_results
 
-        try:
-            collection = self.chroma_client.get_collection(
-                name=f"advisor_{advisor_id}",
-                embedding_function=self.embedding_fn
-            )
-        except ValueError:
-            # Collection doesn't exist
+        index = self._load_index(advisor_id)
+        if not index or not index.get("documents"):
             return []
 
-        results = collection.query(
-            query_texts=[query],
-            n_results=top_k
-        )
+        # Get query embedding
+        query_embedding = np.array(self._get_embedding(query))
 
-        # Format results
-        documents = []
-        if results["documents"] and results["documents"][0]:
-            for i, doc in enumerate(results["documents"][0]):
-                documents.append({
-                    "content": doc,
-                    "metadata": results["metadatas"][0][i] if results["metadatas"] else {},
-                    "distance": results["distances"][0][i] if results["distances"] else 0
-                })
+        # Calculate similarities
+        similarities = []
+        for i, doc_embedding in enumerate(index["embeddings"]):
+            sim = self._cosine_similarity(query_embedding, np.array(doc_embedding))
+            similarities.append((i, sim))
 
-        return documents
+        # Sort by similarity (highest first)
+        similarities.sort(key=lambda x: x[1], reverse=True)
+
+        # Return top k results
+        results = []
+        for i, sim in similarities[:top_k]:
+            results.append({
+                "content": index["documents"][i],
+                "metadata": index["metadatas"][i],
+                "distance": 1 - sim  # Convert similarity to distance for consistency
+            })
+
+        return results
 
     def index_all_advisors(self) -> dict[str, int]:
         """Index all advisors' RAG content."""
