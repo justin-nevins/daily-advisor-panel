@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 Main Panel - Orchestrates the complete advisory experience.
 Combines routing, advisor responses, and voice.

@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 Advisor Runner - Generates responses using GPT-4o with advisor personas.
 Integrates RAG context for enhanced responses.

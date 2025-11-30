@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 Voice integration using ElevenLabs.
 Handles text-to-speech and speech-to-text.

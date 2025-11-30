@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 Advisor management module.
 Loads advisor prompts and manages advisor metadata.

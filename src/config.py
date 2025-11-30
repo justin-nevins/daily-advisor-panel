@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 Configuration module for Daily Advisor Panel.
 Loads API keys and settings from environment variables.
@@ -34,10 +35,10 @@ class ElevenLabsConfig(BaseModel):
     # Voice IDs for each advisor (to be configured)
     voices: dict = {
         # Council Advisors
-        "stoic": "pNInz6obpgDQGcFmaJgB",      # Adam - calm, measured
+        "stoic": "wSO34DbFKBGmeCNpJL5K",      # Updated voice
         "objectivist": "ErXwobaYiN019PkySvjV",  # Antoni - confident
         "zen": "EXAVITQu4vr4xnSDxMaL",         # Bella - serene
-        "wartime": "VR6AewLTigWG4xSOukaG",     # Arnold - commanding
+        "wartime": "pSfivq1mIHnYTVwluxnz",     # Updated voice
         "galactic": "pFZP5JQG7iQjIQuC4Bku",    # Lily - inspirational
         "asymmetric": "TX3LPaxmHKxFdv7VOQHJ",  # Liam - sharp
         # Domain Experts

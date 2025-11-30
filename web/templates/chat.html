@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Advisor Panel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 20px;
+        }
+        header h1 {
+            font-size: 1.3em;
+        }
+        .header-actions {
+            display: flex;
+            gap: 10px;
+        }
+        .btn-small {
+            padding: 8px 16px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: #fff;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.85em;
+            transition: background 0.2s;
+        }
+        .btn-small:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        .chat-area {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .message {
+            max-width: 85%;
+            padding: 15px 20px;
+            border-radius: 18px;
+            line-height: 1.5;
+        }
+        .message.user {
+            align-self: flex-end;
+            background: linear-gradient(135deg, #4a9eff 0%, #6c5ce7 100%);
+        }
+        .message.advisor {
+            align-self: flex-start;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .message .advisor-name {
+            font-size: 0.8em;
+            color: #4a9eff;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .message .content {
+            white-space: pre-wrap;
+        }
+        .message .play-btn {
+            margin-top: 10px;
+            padding: 6px 12px;
+            background: rgba(74, 158, 255, 0.3);
+            border: none;
+            border-radius: 15px;
+            color: #fff;
+            cursor: pointer;
+            font-size: 0.8em;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .message .play-btn:hover {
+            background: rgba(74, 158, 255, 0.5);
+        }
+        .message .play-btn.playing {
+            background: rgba(255, 59, 48, 0.3);
+        }
+        .input-area {
+            padding: 20px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .input-wrapper {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        #query-input {
+            flex: 1;
+            padding: 15px 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 25px;
+            background: rgba(255,255,255,0.05);
+            color: #fff;
+            font-size: 1em;
+            outline: none;
+        }
+        #query-input:focus {
+            border-color: #4a9eff;
+        }
+        #query-input::placeholder {
+            color: #666;
+        }
+        .mic-btn, .send-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .mic-btn {
+            background: rgba(255,255,255,0.1);
+        }
+        .mic-btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        .mic-btn.recording {
+            background: #ff3b30;
+            animation: pulse 1s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .send-btn {
+            background: linear-gradient(135deg, #4a9eff 0%, #6c5ce7 100%);
+        }
+        .send-btn:hover {
+            transform: scale(1.05);
+        }
+        .send-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .loading {
+            display: none;
+            align-self: flex-start;
+            padding: 15px 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 18px;
+        }
+        .loading.show {
+            display: block;
+        }
+        .loading-dots {
+            display: flex;
+            gap: 5px;
+        }
+        .loading-dots span {
+            width: 8px;
+            height: 8px;
+            background: #4a9eff;
+            border-radius: 50%;
+            animation: bounce 1.4s infinite ease-in-out both;
+        }
+        .loading-dots span:nth-child(1) { animation-delay: -0.32s; }
+        .loading-dots span:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+        .advisor-select {
+            margin-bottom: 10px;
+        }
+        .advisor-select select {
+            padding: 8px 15px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 8px;
+            color: #fff;
+            font-size: 0.9em;
+            cursor: pointer;
+        }
+        .advisor-select select option {
+            background: #1a1a2e;
+        }
+        .voice-toggle {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85em;
+            color: #888;
+        }
+        .voice-toggle input {
+            cursor: pointer;
+        }
+        .options-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Daily Advisor Panel</h1>
+            <div class="header-actions">
+                <button class="btn-small" onclick="clearChat()">Clear</button>
+                <a href="/logout" class="btn-small">Logout</a>
+            </div>
+        </header>
+
+        <div class="chat-area" id="chat-area">
+            <div class="message advisor">
+                <div class="advisor-name">Welcome</div>
+                <div class="content">Hello! I'm your executive advisory panel. Ask me anything about business challenges, stress management, strategy, or personal development. I'll route your question to the most appropriate advisor.</div>
+            </div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="loading-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <div class="options-row">
+                <div class="advisor-select">
+                    <select id="advisor-select">
+                        <option value="">Auto-route (recommended)</option>
+                        {% for id, name in advisors.items() %}
+                        <option value="{{ id }}">{{ name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <label class="voice-toggle">
+                    <input type="checkbox" id="voice-enabled" checked>
+                    Voice responses
+                </label>
+                <label class="voice-toggle" style="margin-left: 15px;">
+                    <input type="checkbox" id="conversation-mode">
+                    Conversation mode
+                </label>
+            </div>
+            <div class="input-wrapper">
+                <button class="mic-btn" id="mic-btn" onclick="toggleRecording()" title="Voice input">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                    </svg>
+                </button>
+                <input type="text" id="query-input" placeholder="Type or speak your question..." onkeypress="handleKeyPress(event)">
+                <button class="send-btn" id="send-btn" onclick="sendMessage()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let isRecording = false;
+        let recognition = null;
+        let currentAudio = null;
+        let silenceTimer = null;
+        let lastSpeechTime = 0;
+        const SILENCE_THRESHOLD = 2500; // 2.5 seconds of silence triggers send
+
+        // Initialize speech recognition
+        if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+            const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+            recognition = new SpeechRecognition();
+            recognition.continuous = true;  // Keep listening through pauses
+            recognition.interimResults = true;
+            recognition.lang = 'en-US';
+
+            recognition.onresult = (event) => {
+                let finalTranscript = '';
+                let interimTranscript = '';
+
+                for (let i = event.resultIndex; i < event.results.length; i++) {
+                    const transcript = event.results[i][0].transcript;
+                    if (event.results[i].isFinal) {
+                        finalTranscript += transcript + ' ';
+                    } else {
+                        interimTranscript += transcript;
+                    }
+                }
+
+                const input = document.getElementById('query-input');
+                // Append final results, show interim in real-time
+                if (finalTranscript) {
+                    input.value = (input.dataset.finalText || '') + finalTranscript;
+                    input.dataset.finalText = input.value;
+                }
+                if (interimTranscript) {
+                    input.value = (input.dataset.finalText || '') + interimTranscript;
+                }
+
+                // Track speech activity for conversation mode
+                lastSpeechTime = Date.now();
+                resetSilenceTimer();
+            };
+
+            recognition.onend = () => {
+                // Only stop if user manually stopped (not browser timeout)
+                if (isRecording) {
+                    // Browser stopped due to silence - restart to keep listening
+                    try {
+                        recognition.start();
+                    } catch (e) {
+                        // If restart fails, user must click again
+                        isRecording = false;
+                        document.getElementById('mic-btn').classList.remove('recording');
+                    }
+                }
+            };
+
+            recognition.onerror = (event) => {
+                if (event.error === 'no-speech') {
+                    // No speech detected, keep listening
+                    return;
+                }
+                console.error('Speech recognition error:', event.error);
+                isRecording = false;
+                document.getElementById('mic-btn').classList.remove('recording');
+            };
+        }
+
+        function isConversationMode() {
+            return document.getElementById('conversation-mode').checked;
+        }
+
+        function resetSilenceTimer() {
+            if (silenceTimer) {
+                clearTimeout(silenceTimer);
+            }
+
+            if (isConversationMode() && isRecording) {
+                silenceTimer = setTimeout(() => {
+                    const input = document.getElementById('query-input');
+                    if (input.value.trim() && isRecording) {
+                        // Auto-send after silence in conversation mode
+                        stopRecordingAndSend();
+                    }
+                }, SILENCE_THRESHOLD);
+            }
+        }
+
+        function stopRecordingAndSend() {
+            if (!isRecording) return;
+
+            isRecording = false;
+            if (silenceTimer) {
+                clearTimeout(silenceTimer);
+                silenceTimer = null;
+            }
+            recognition.stop();
+            document.getElementById('mic-btn').classList.remove('recording');
+
+            const input = document.getElementById('query-input');
+            input.dataset.finalText = '';
+
+            if (input.value.trim()) {
+                sendMessage();
+            }
+        }
+
+        function toggleRecording() {
+            if (!recognition) {
+                alert('Speech recognition not supported in this browser. Try Chrome.');
+                return;
+            }
+
+            const input = document.getElementById('query-input');
+
+            if (isRecording) {
+                // Stop recording and send
+                stopRecordingAndSend();
+            } else {
+                // Start recording
+                input.value = '';
+                input.dataset.finalText = '';
+                recognition.start();
+                isRecording = true;
+                document.getElementById('mic-btn').classList.add('recording');
+
+                if (isConversationMode()) {
+                    input.placeholder = 'Listening... pause when done speaking';
+                } else {
+                    input.placeholder = 'Listening... click mic again when done';
+                }
+            }
+        }
+
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById('query-input');
+            const query = input.value.trim();
+            if (!query) return;
+
+            const advisorSelect = document.getElementById('advisor-select');
+            const selectedAdvisor = advisorSelect.value;
+            const voiceEnabled = document.getElementById('voice-enabled').checked;
+
+            // Add user message
+            addMessage(query, 'user');
+            input.value = '';
+            input.placeholder = 'Type or speak your question...';  // Reset placeholder
+
+            // Show loading
+            document.getElementById('loading').classList.add('show');
+            document.getElementById('send-btn').disabled = true;
+
+            try {
+                const response = await fetch('/api/ask', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        query: query,
+                        advisor: selectedAdvisor || null,
+                        voice: voiceEnabled
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    addMessage(data.content, 'advisor', data.advisor_name, data.advisor_id, voiceEnabled);
+
+                    // Auto-play voice if enabled
+                    if (voiceEnabled) {
+                        playAdvisorVoice(data.content, data.advisor_id);
+                    } else if (isConversationMode()) {
+                        // No voice, but in conversation mode - resume listening
+                        setTimeout(() => {
+                            toggleRecording();
+                        }, 500);
+                    }
+                } else {
+                    addMessage('Sorry, there was an error: ' + data.error, 'advisor', 'System');
+                }
+            } catch (error) {
+                addMessage('Connection error. Please try again.', 'advisor', 'System');
+            }
+
+            document.getElementById('loading').classList.remove('show');
+            document.getElementById('send-btn').disabled = false;
+        }
+
+        function addMessage(content, type, advisorName = null, advisorId = null, showPlayBtn = false) {
+            const chatArea = document.getElementById('chat-area');
+            const msg = document.createElement('div');
+            msg.className = `message ${type}`;
+
+            if (type === 'advisor' && advisorName) {
+                msg.innerHTML = `
+                    <div class="advisor-name">${advisorName}</div>
+                    <div class="content">${content}</div>
+                    ${showPlayBtn ? `<button class="play-btn" onclick="playAdvisorVoice('${encodeURIComponent(content)}', '${advisorId}', this)">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Play
+                    </button>` : ''}
+                `;
+            } else {
+                msg.innerHTML = `<div class="content">${content}</div>`;
+            }
+
+            chatArea.appendChild(msg);
+            chatArea.scrollTop = chatArea.scrollHeight;
+        }
+
+        async function playAdvisorVoice(text, advisorId, btn = null) {
+            // Stop any current audio
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio = null;
+            }
+
+            if (btn) {
+                btn.classList.add('playing');
+                btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg> Playing...';
+            }
+
+            try {
+                const response = await fetch('/api/speak', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        text: decodeURIComponent(text),
+                        advisor_id: advisorId
+                    })
+                });
+
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = URL.createObjectURL(blob);
+                    currentAudio = new Audio(url);
+                    currentAudio.play();
+
+                    currentAudio.onended = () => {
+                        if (btn) {
+                            btn.classList.remove('playing');
+                            btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> Play';
+                        }
+                        currentAudio = null;
+
+                        // In conversation mode, auto-resume listening after response
+                        if (isConversationMode() && !isRecording) {
+                            setTimeout(() => {
+                                toggleRecording();
+                            }, 300); // Brief pause before resuming
+                        }
+                    };
+                }
+            } catch (error) {
+                console.error('Voice playback error:', error);
+                if (btn) {
+                    btn.classList.remove('playing');
+                    btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg> Play';
+                }
+            }
+        }
+
+        async function clearChat() {
+            await fetch('/api/clear', { method: 'POST' });
+            const chatArea = document.getElementById('chat-area');
+            chatArea.innerHTML = `
+                <div class="message advisor">
+                    <div class="advisor-name">Welcome</div>
+                    <div class="content">Chat cleared. How can I help you?</div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 Chief of Staff - Routing logic for advisor selection.
 Uses GPT-4o-mini to analyze queries and route to appropriate advisors.
@@ -101,8 +102,8 @@ class ChiefOfStaff:
         result = json.loads(response.choices[0].message.content)
 
         return RoutingDecision(
-            primary_advisor=result.get("primary_advisor", "stoic"),
-            secondary_advisor=result.get("secondary_advisor"),
+            primary_advisor=result.get("primary_advisor", "stoic").lower(),
+            secondary_advisor=result.get("secondary_advisor", "").lower() if result.get("secondary_advisor") else None,
             confidence=result.get("confidence", 0.5),
             reasoning=result.get("reasoning", ""),
             situation_type=result.get("situation_type", "SITUATIONAL")

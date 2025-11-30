@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 RAG Engine for Daily Advisor Panel.
 Handles embedding generation, storage, and retrieval using OpenAI + NumPy.
