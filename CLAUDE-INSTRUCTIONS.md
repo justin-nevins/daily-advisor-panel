@@ -23,10 +23,18 @@
 - `.env` - Environment variables
 
 ## Current Status
-[To be updated by /bye command]
+- Deployed to Railway: https://web-production-8ed2af.up.railway.app
+- Web interface complete with voice I/O
+- Password protection enabled
+- 8 advisors with RAG content ready
 
 ## Next Steps
-[To be updated by /bye command]
+1. Add env vars in Railway (OPENAI_API_KEY, ELEVENLABS_API_KEY, ACCESS_PASSWORD, SESSION_SECRET)
+2. Test voice input/output on deployed site
+3. Build landing page for public launch
 
 ## Last Session
-[To be updated by /bye command]
+**Date:** 2025-12-05
+- Deployed to Railway successfully
+- Added Procfile, railway.json, web dependencies
+- Fixed branch name in instructions (main → master)
