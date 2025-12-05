@@ -5,10 +5,10 @@
 **Location:** `/home/nostep/projects/daily-advisor-panel/`
 **VCS:** GitHub (SSH)
 **Repository:** git@github.com:Cato-Pine/daily-advisor-panel.git
-**Branch:** main
+**Branch:** master
 
 ## Before Starting
-1. Pull latest: `cd /home/nostep/projects/daily-advisor-panel && git pull origin main`
+1. Pull latest: `cd /home/nostep/projects/daily-advisor-panel && git pull origin master`
 2. Activate venv if exists: `source venv/bin/activate`
 3. Check tests: `pytest tests/`
 
