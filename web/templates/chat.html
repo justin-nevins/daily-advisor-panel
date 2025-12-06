@@ -305,7 +305,8 @@
                 let finalTranscript = '';
                 let interimTranscript = '';
 
-                for (let i = event.resultIndex; i < event.results.length; i++) {
+                // Rebuild entire transcript from all results (mobile-compatible)
+                for (let i = 0; i < event.results.length; i++) {
                     const transcript = event.results[i][0].transcript;
                     if (event.results[i].isFinal) {
                         finalTranscript += transcript + ' ';
@@ -315,14 +316,9 @@
                 }
 
                 const input = document.getElementById('query-input');
-                // Append final results, show interim in real-time
-                if (finalTranscript) {
-                    input.value = (input.dataset.finalText || '') + finalTranscript;
-                    input.dataset.finalText = input.value;
-                }
-                if (interimTranscript) {
-                    input.value = (input.dataset.finalText || '') + interimTranscript;
-                }
+                // Set full transcript (not append) to avoid mobile duplication
+                input.value = finalTranscript + interimTranscript;
+                input.dataset.finalText = finalTranscript;
 
                 // Track speech activity for conversation mode
                 lastSpeechTime = Date.now();
