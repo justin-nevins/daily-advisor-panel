@@ -27,14 +27,17 @@
 - Web interface complete with voice I/O
 - Password protection enabled
 - 8 advisors with RAG content ready
+- Zep memory integration assessed (see `docs/zep-integration-plan.md`)
 
 ## Next Steps
-1. Add env vars in Railway (OPENAI_API_KEY, ELEVENLABS_API_KEY, ACCESS_PASSWORD, SESSION_SECRET)
-2. Test voice input/output on deployed site
-3. Build landing page for public launch
+1. **Memory Feature:** Decide on user identity strategy (session-based vs accounts vs UUID)
+2. **Memory Feature:** If proceeding with Zep, add session management and async patterns
+3. Test voice input/output on deployed site
+4. Build landing page for public launch
 
 ## Last Session
-**Date:** 2025-12-05
-- Deployed to Railway successfully
-- Added Procfile, railway.json, web dependencies
-- Fixed branch name in instructions (main → master)
+**Date:** 2025-12-09
+- Created Zep Cloud viability assessment for persistent user memory
+- Researched temporal knowledge graph architecture (Graphiti)
+- Documented architecture gaps: session isolation, user/session ID, async patterns
+- Added `docs/zep-integration-plan.md` with implementation phases
