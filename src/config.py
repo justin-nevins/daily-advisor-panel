@@ -5,13 +5,30 @@ Loads API keys and settings from environment variables.
 """
 
 import os
+import uuid
 from pathlib import Path
 from dotenv import load_dotenv
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from typing import Optional
 
 # Load .env file
 load_dotenv()
+
+
+class UserContext(BaseModel):
+    """
+    User identity context for session-aware operations.
+    Required for Zep memory isolation and future OAuth integrations.
+    """
+    user_id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    session_id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    # Future: connected_services: list[str] = []  # e.g., ["gmail", "calendar"]
+
+    @classmethod
+    def anonymous(cls) -> "UserContext":
+        """Create an anonymous user context (for backwards compatibility)."""
+        return cls()
+
 
 # Project paths
 PROJECT_ROOT = Path(__file__).parent.parent

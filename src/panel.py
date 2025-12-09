@@ -7,6 +7,7 @@ Combines routing, advisor responses, and voice.
 from typing import Optional
 from pydantic import BaseModel
 
+from .config import UserContext
 from .router import get_router, RoutingDecision
 from .advisor_runner import get_advisor_runner, AdvisorResponse, ConversationMessage
 from .voice import get_voice_engine
@@ -24,7 +25,8 @@ class PanelResponse(BaseModel):
 class AdvisoryPanel:
     """Main orchestrator for the advisory panel."""
 
-    def __init__(self):
+    def __init__(self, user_context: Optional[UserContext] = None):
+        self.user_context = user_context or UserContext.anonymous()
         self.router = get_router()
         self.advisor_runner = get_advisor_runner()
         self.voice_engine = get_voice_engine()
@@ -143,13 +145,39 @@ class AdvisoryPanel:
         ]
 
 
-# Singleton instance
-_panel: Optional[AdvisoryPanel] = None
+# Session-aware panel instances
+_panels: dict[str, AdvisoryPanel] = {}
+_default_panel: Optional[AdvisoryPanel] = None
 
 
-def get_panel() -> AdvisoryPanel:
-    """Get the singleton panel instance."""
-    global _panel
-    if _panel is None:
-        _panel = AdvisoryPanel()
-    return _panel
+def get_panel(user_context: Optional[UserContext] = None) -> AdvisoryPanel:
+    """
+    Get a panel instance for the given user context.
+
+    Args:
+        user_context: User identity context. If None, returns a shared default panel
+                     (backwards compatible behavior).
+
+    Returns:
+        AdvisoryPanel instance for the user's session
+    """
+    global _default_panel, _panels
+
+    if user_context is None:
+        # Backwards compatibility: return shared default panel
+        if _default_panel is None:
+            _default_panel = AdvisoryPanel()
+        return _default_panel
+
+    # Session-aware: get or create panel for this session
+    session_key = f"{user_context.user_id}:{user_context.session_id}"
+    if session_key not in _panels:
+        _panels[session_key] = AdvisoryPanel(user_context)
+    return _panels[session_key]
+
+
+def clear_session(user_context: UserContext) -> None:
+    """Clear a specific user session."""
+    session_key = f"{user_context.user_id}:{user_context.session_id}"
+    if session_key in _panels:
+        del _panels[session_key]

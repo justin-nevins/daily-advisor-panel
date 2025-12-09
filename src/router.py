@@ -22,6 +22,16 @@ class RoutingDecision(BaseModel):
     situation_type: str
 
 
+class ContextBlock(BaseModel):
+    """
+    A block of context to inject into routing decisions.
+    Enables extensible context sources (Zep memory, calendar, email, etc.)
+    """
+    source: str  # e.g., "zep", "calendar", "gmail"
+    content: str
+    priority: int = 0  # Higher priority blocks appear first
+
+
 CHIEF_OF_STAFF_PROMPT = """You are the Chief of Staff, a meta-routing agent for an executive advisory panel.
 
 Your job is to analyze the user's situation and route them to the most appropriate advisor(s).
@@ -82,12 +92,39 @@ class ChiefOfStaff:
         self.client = OpenAI(api_key=config.openai.api_key)
         self.advisors = load_all_advisors()
 
-    def route(self, user_query: str, conversation_context: str = "") -> RoutingDecision:
-        """Analyze query and determine which advisor(s) to route to."""
+    def route(
+        self,
+        user_query: str,
+        conversation_context: str = "",
+        context_blocks: Optional[list[ContextBlock]] = None
+    ) -> RoutingDecision:
+        """
+        Analyze query and determine which advisor(s) to route to.
 
-        context_prompt = ""
+        Args:
+            user_query: The user's question or situation
+            conversation_context: Recent conversation history (legacy parameter)
+            context_blocks: Extensible context sources (Zep, calendar, email, etc.)
+
+        Returns:
+            RoutingDecision with selected advisor(s) and reasoning
+        """
+        # Build context from multiple sources
+        context_sections = []
+
+        # Legacy conversation context
         if conversation_context:
-            context_prompt = f"\n\n## Recent Conversation Context:\n{conversation_context}"
+            context_sections.append(f"## Recent Conversation Context:\n{conversation_context}")
+
+        # Extensible context blocks (sorted by priority, highest first)
+        if context_blocks:
+            sorted_blocks = sorted(context_blocks, key=lambda b: -b.priority)
+            for block in sorted_blocks:
+                context_sections.append(f"## {block.source.title()} Context:\n{block.content}")
+
+        context_prompt = "\n\n".join(context_sections) if context_sections else ""
+        if context_prompt:
+            context_prompt = f"\n\n{context_prompt}"
 
         response = self.client.chat.completions.create(
             model=config.openai.router_model,

@@ -29,7 +29,7 @@ class TestPanelResponse:
             advisor_name="The Architect of Resilience",
             content="Here's my advice...",
             sources=[],
-            confidence=0.9
+            rag_context_used=False
         )
 
         response = PanelResponse(
@@ -57,7 +57,7 @@ class TestPanelResponse:
             advisor_name="The Architect of Resilience",
             content="Primary response",
             sources=[],
-            confidence=0.9
+            rag_context_used=False
         )
 
         secondary = AdvisorResponse(
@@ -65,7 +65,7 @@ class TestPanelResponse:
             advisor_name="The Mindful Essentialist",
             content="Secondary response",
             sources=[],
-            confidence=0.85
+            rag_context_used=False
         )
 
         response = PanelResponse(
@@ -145,7 +145,7 @@ class TestAdvisoryPanel:
             advisor_name="The Architect of Resilience",
             content="Here's my advice on handling stress...",
             sources=["stoic-philosophy.md"],
-            confidence=0.9
+            rag_context_used=True
         )
 
         panel.router.route = MagicMock(return_value=routing)
@@ -173,7 +173,7 @@ class TestAdvisoryPanel:
             advisor_name="The Architect of Resilience",
             content="My response",
             sources=[],
-            confidence=0.9
+            rag_context_used=False
         )
 
         panel.router.route = MagicMock(return_value=routing)
@@ -207,7 +207,7 @@ class TestAdvisoryPanel:
             advisor_name="The Architect of Resilience",
             content="Response",
             sources=[],
-            confidence=0.9
+            rag_context_used=False
         )
 
         panel.router.route = MagicMock(return_value=routing)
@@ -240,7 +240,7 @@ class TestAdvisoryPanel:
             advisor_name="The Architect of Resilience",
             content="Primary advice",
             sources=[],
-            confidence=0.9
+            rag_context_used=False
         )
 
         secondary_response = AdvisorResponse(
@@ -248,7 +248,7 @@ class TestAdvisoryPanel:
             advisor_name="The Mindful Essentialist",
             content="Secondary advice",
             sources=[],
-            confidence=0.85
+            rag_context_used=False
         )
 
         panel.router.route = MagicMock(return_value=routing)
@@ -268,7 +268,7 @@ class TestAdvisoryPanel:
             advisor_name="The Founder's Advocate",
             content="Here's my startup advice...",
             sources=["startup-guide.md"],
-            confidence=0.95
+            rag_context_used=True
         )
 
         panel.advisor_runner.generate_response = MagicMock(
@@ -300,7 +300,7 @@ class TestAdvisoryPanel:
             advisor_name="The Architect of Resilience",
             content="My response",
             sources=[],
-            confidence=0.9
+            rag_context_used=False
         )
 
         audio_bytes = b"fake audio data"
@@ -330,7 +330,7 @@ class TestAdvisoryPanel:
             advisor_name="The Architect of Resilience",
             content="My response",
             sources=[],
-            confidence=0.9
+            rag_context_used=False
         )
 
         panel.router.route = MagicMock(return_value=routing)
@@ -358,7 +358,7 @@ class TestPanelSingleton:
              patch("src.panel.get_voice_engine"):
 
             import src.panel
-            src.panel._panel = None
+            src.panel._default_panel = None
 
             panel1 = get_panel()
             panel2 = get_panel()
@@ -372,7 +372,7 @@ class TestPanelSingleton:
              patch("src.panel.get_voice_engine"):
 
             import src.panel
-            src.panel._panel = None
+            src.panel._default_panel = None
 
             panel = get_panel()
 

@@ -9,7 +9,8 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-from .panel import get_panel
+from .config import UserContext
+from .panel import get_panel, clear_session
 from .advisors import ADVISOR_NAMES
 from .voice import ELEVENLABS_AVAILABLE
 
@@ -34,6 +35,8 @@ app.add_middleware(
 class ConsultRequest(BaseModel):
     query: str
     include_secondary: bool = False
+    user_id: Optional[str] = None
+    session_id: Optional[str] = None
 
 
 class AdvisorResponse(BaseModel):
@@ -52,6 +55,20 @@ class ConsultResponse(BaseModel):
 class DirectConsultRequest(BaseModel):
     advisor_id: str
     query: str
+    user_id: Optional[str] = None
+    session_id: Optional[str] = None
+
+
+class ClearRequest(BaseModel):
+    user_id: Optional[str] = None
+    session_id: Optional[str] = None
+
+
+def _get_user_context(user_id: Optional[str], session_id: Optional[str]) -> Optional[UserContext]:
+    """Create UserContext from request parameters if provided."""
+    if user_id and session_id:
+        return UserContext(user_id=user_id, session_id=session_id)
+    return None
 
 
 # Endpoints
@@ -89,9 +106,12 @@ async def consult(request: ConsultRequest):
     """
     Consult the advisory panel with a query.
     The Chief of Staff routes to the appropriate advisor(s).
+
+    Optional user_id and session_id enable session-aware conversations.
     """
     try:
-        panel = get_panel()
+        user_context = _get_user_context(request.user_id, request.session_id)
+        panel = get_panel(user_context)
         result = panel.consult(
             user_query=request.query,
             include_secondary=request.include_secondary
@@ -131,6 +151,8 @@ async def consult(request: ConsultRequest):
 async def consult_specific(advisor_id: str, request: DirectConsultRequest):
     """
     Bypass routing and consult a specific advisor directly.
+
+    Optional user_id and session_id enable session-aware conversations.
     """
     if advisor_id not in ADVISOR_NAMES:
         raise HTTPException(
@@ -139,7 +161,8 @@ async def consult_specific(advisor_id: str, request: DirectConsultRequest):
         )
 
     try:
-        panel = get_panel()
+        user_context = _get_user_context(request.user_id, request.session_id)
+        panel = get_panel(user_context)
         result = panel.consult_specific_advisor(
             advisor_id=advisor_id,
             user_query=request.query
@@ -157,10 +180,19 @@ async def consult_specific(advisor_id: str, request: DirectConsultRequest):
 
 
 @app.post("/clear")
-async def clear_history():
-    """Clear conversation history."""
-    panel = get_panel()
-    panel.clear_history()
+async def clear_history(request: Optional[ClearRequest] = None):
+    """
+    Clear conversation history.
+
+    If user_id and session_id are provided, clears that specific session.
+    Otherwise, clears the default shared panel.
+    """
+    if request and request.user_id and request.session_id:
+        user_context = UserContext(user_id=request.user_id, session_id=request.session_id)
+        clear_session(user_context)
+    else:
+        panel = get_panel()
+        panel.clear_history()
     return {"status": "cleared"}
 
 
