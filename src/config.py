@@ -64,9 +64,16 @@ class ElevenLabsConfig(BaseModel):
     }
 
 
+class GmailConfig(BaseModel):
+    client_id: str = os.getenv("GMAIL_CLIENT_ID", "")
+    client_secret: str = os.getenv("GMAIL_CLIENT_SECRET", "")
+    redirect_uri: str = os.getenv("GMAIL_REDIRECT_URI", "http://localhost:8000/auth/gmail/callback")
+
+
 class Config(BaseModel):
     openai: OpenAIConfig = OpenAIConfig()
     elevenlabs: ElevenLabsConfig = ElevenLabsConfig()
+    gmail: GmailConfig = GmailConfig()
 
     # RAG settings
     chunk_size: int = 500

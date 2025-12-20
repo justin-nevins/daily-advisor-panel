@@ -13,6 +13,8 @@ from .config import UserContext
 from .panel import get_panel, clear_session
 from .advisors import ADVISOR_NAMES
 from .voice import ELEVENLABS_AVAILABLE
+from .api.gmail_auth import router as gmail_auth_router
+from .api.email import router as email_router
 
 # Create FastAPI app
 app = FastAPI(
@@ -194,6 +196,12 @@ async def clear_history(request: Optional[ClearRequest] = None):
         panel = get_panel()
         panel.clear_history()
     return {"status": "cleared"}
+
+
+
+# Include sub-routers
+app.include_router(gmail_auth_router)
+app.include_router(email_router)
 
 
 # Run with: uvicorn src.api:app --reload
