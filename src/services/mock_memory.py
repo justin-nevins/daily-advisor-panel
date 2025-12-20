@@ -1,15 +1,27 @@
 # src/services/mock_memory.py
+"""
+Memory service adapter for Daily Advisor Panel.
 
+Supports both mock (in-memory) and real (SQLite) implementations.
+Set USE_REAL_MEMORY=true in environment to use ai-memory-system.
+"""
+
+import os
 from typing import List, Optional
 from dataclasses import dataclass
 from datetime import datetime
 from enum import Enum
+
+# Toggle: set USE_REAL_MEMORY=true to use ai-memory-system
+USE_REAL_MEMORY = os.getenv("USE_REAL_MEMORY", "false").lower() == "true"
+
 
 class MemoryType(Enum):
     SHORT_TERM = "short_term"
     EPISODIC = "episodic"
     SEMANTIC = "semantic"
     PROCEDURAL = "procedural"
+
 
 @dataclass
 class Memory:
@@ -21,8 +33,9 @@ class Memory:
     user_id: str
     metadata: Optional[dict] = None
 
+
 class MockMemoryService:
-    """Mock implementation - replace with real ai-memory-system later"""
+    """In-memory mock implementation for development."""
 
     def __init__(self):
         self._memories = {}  # user_id -> list of memories
@@ -68,8 +81,26 @@ class MockMemoryService:
         if user_id not in self._memories:
             return ""
         memories = self._memories[user_id][-limit:]
-        return "
-".join([f"- {m.content}" for m in memories])
+        return "\n".join([f"- {m.content}" for m in memories])
+
+
+def _create_memory_service():
+    """Factory function to create the appropriate memory service."""
+    if USE_REAL_MEMORY:
+        try:
+            from ai_memory import SQLiteMemoryService
+            db_path = os.getenv("MEMORY_DB_PATH", "~/.dap/memories.db")
+            db_path = os.path.expanduser(db_path)
+            os.makedirs(os.path.dirname(db_path), exist_ok=True)
+            print(f"[Memory] Using real SQLiteMemoryService at {db_path}")
+            return SQLiteMemoryService(db_path=db_path)
+        except ImportError:
+            print("[Memory] ai-memory-system not installed, falling back to mock")
+            return MockMemoryService()
+    else:
+        print("[Memory] Using MockMemoryService (set USE_REAL_MEMORY=true for real)")
+        return MockMemoryService()
+
 
 # Singleton for use across the app
-memory_service = MockMemoryService()
+memory_service = _create_memory_service()
