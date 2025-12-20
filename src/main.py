@@ -204,4 +204,4 @@ app.include_router(gmail_auth_router)
 app.include_router(email_router)
 
 
-# Run with: uvicorn src.api:app --reload
+# Run with: uvicorn src.main:app --reload
