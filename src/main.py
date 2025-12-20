@@ -15,6 +15,7 @@ from .advisors import ADVISOR_NAMES
 from .voice import ELEVENLABS_AVAILABLE
 from .api.gmail_auth import router as gmail_auth_router
 from .api.email import router as email_router
+from .api.proton import router as proton_router
 
 # Create FastAPI app
 app = FastAPI(
@@ -202,6 +203,7 @@ async def clear_history(request: Optional[ClearRequest] = None):
 # Include sub-routers
 app.include_router(gmail_auth_router)
 app.include_router(email_router)
+app.include_router(proton_router)
 
 
 # Run with: uvicorn src.main:app --reload
