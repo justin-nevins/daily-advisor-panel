@@ -17,7 +17,8 @@
 - pytest for testing
 
 ## Key Files
-- `advisors/` - Advisor modules
+- `ADVISOR-LINEUP.md` - **NEW 8 advisor lineup documentation** (The Philosopher, The Diplomat, The Visionary, The Strategist, The General, The Optimizer, The Founder, The Chief of Staff)
+- `advisors/` - Advisor modules (needs update to match new lineup)
 - `data/` - Configuration data
 - `tests/` - Test suite
 - `.env` - Environment variables
@@ -29,7 +30,7 @@
 - **Protonmail Bridge:** Running as systemd service on do-stoic
 - Web interface complete with voice I/O
 - Password protection enabled
-- 8 advisors with RAG content ready
+- 8 NEW advisors defined (see ADVISOR-LINEUP.md) - prompt files need update
 - **Gmail API complete** - 7 endpoints via OAuth
 - **Protonmail API complete** - 9 endpoints via Bridge IMAP (LIVE on server)
 - **Memory integration ready** - toggle via `USE_REAL_MEMORY=true`
@@ -82,14 +83,16 @@ journalctl -u daily-advisor-panel -f
 
 ## Last Session
 **Date:** 2025-12-20
+- Created ADVISOR-LINEUP.md with new 8-advisor structure
+- New advisors: The Philosopher, The Diplomat, The Visionary, The Strategist, The General, The Optimizer, The Founder, The Chief of Staff
+- Merged: Stoic + Montalban → The Philosopher
+- Expanded: Greechan → The Founder
+- NEW: The Chief of Staff for daily operations/calendar/email triage
+
+**Previous (2025-12-20):**
 - Deployed DAP to do-stoic server as systemd service (port 8001)
 - Installed Protonmail Bridge on server with systemd service
 - Configured Caddy proxy: api.nevins.cloud → localhost:8001 (SSL)
-- Proton API endpoints verified working on server
-
-**Previous (2025-12-20):**
-- Added full Protonmail integration via Bridge IMAP/SMTP
-- Created proton_service.py, proton.py (API routes)
 
 **Previous (2025-12-19):**
 - Renamed `src/api.py` → `src/main.py` (fixed import conflict)
