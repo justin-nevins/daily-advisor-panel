@@ -165,14 +165,14 @@ async def draft_proton_email(request: ProtonDraftRequest) -> ProtonDraftResponse
     {
         "message_id": "123",  # Optional: message to reply to
         "instructions": "politely decline the meeting",
-        "advisor": "stoic",  # Optional: specific advisor
+        "advisor": "optimizer",  # Optional: specific advisor
         "user_id": "user123"  # Optional
     }
 
     Response:
     {
         "draft": "Dear John, ...",
-        "advisor_used": "stoic",
+        "advisor_used": "optimizer",
         "notes": "Consider mentioning alternative times"
     }
     """
@@ -291,7 +291,7 @@ Provide:
 3. Important details to remember"""
 
         result = panel.consult_specific_advisor(
-            advisor_id="wartime",
+            advisor_id="chief-of-staff",
             user_query=summary_query
         )
 
@@ -311,7 +311,7 @@ Provide:
         return {
             "thread": thread,
             "ai_summary": result.content,
-            "analyzed_by": "wartime",
+            "analyzed_by": "chief-of-staff",
             "timestamp": datetime.now().isoformat()
         }
 

@@ -1,8 +1,8 @@
 {
   "advisors": {
-    "wartime": {
-      "id": "wartime",
-      "name": "The Wartime General",
+    "general": {
+      "id": "general",
+      "name": "The General",
       "type": "council",
       "primary_keywords": [
         "competitor", "threat", "attack", "defend", "battle", "war", "fight",
@@ -18,25 +18,26 @@
       ],
       "weight": 1.0
     },
-    "stoic": {
-      "id": "stoic",
-      "name": "The Architect of Resilience",
+    "philosopher": {
+      "id": "philosopher",
+      "name": "The Philosopher",
       "type": "council",
       "primary_keywords": [
         "stress", "chaos", "panic", "failure", "control", "uncontrollable",
         "market crash", "anxious", "anxiety", "uncertainty", "fear", "setback",
-        "resilience", "calm", "regulate", "overwhelmed"
+        "resilience", "calm", "regulate", "overwhelmed", "burnout", "exhausted",
+        "wellness", "mindfulness", "meditation", "balance"
       ],
       "secondary_keywords": [
-        "emotional", "exhaustion", "processing", "reflection", "mindset"
+        "emotional", "exhaustion", "processing", "reflection", "mindset", "recovery"
       ],
       "exclusion_keywords": [
-        "tactical", "prioritize tasks", "healthcare", "nurses"
+        "tactical", "prioritize tasks", "calendar", "schedule"
       ],
       "context_rules": {
         "burnout": {
           "match_with": ["emotional", "exhaustion", "recovery", "mental"],
-          "exclude_with": ["tasks", "workload", "healthcare", "nurses"]
+          "exclude_with": ["tasks", "workload", "prioritization"]
         },
         "overwhelmed": {
           "match_with": ["emotional", "anxiety", "panic", "scared"],
@@ -49,186 +50,193 @@
       },
       "weight": 0.9
     },
-    "objectivist": {
-      "id": "objectivist",
-      "name": "The Prime Mover",
+    "visionary": {
+      "id": "visionary",
+      "name": "The Visionary",
       "type": "council",
       "primary_keywords": [
-        "vision", "consensus", "innovation", "monopoly", "contrarian",
-        "compromise", "bureaucracy", "regulation", "conviction", "unique",
-        "different", "breakthrough", "pioneer", "first", "original"
+        "vision", "consensus", "conviction", "monopoly", "contrarian",
+        "compromise", "unique", "different", "breakthrough", "pioneer",
+        "first", "original", "critics", "disagree", "mediocre", "exceptional"
       ],
       "secondary_keywords": [
-        "compete", "competition", "founder conviction", "mediocrity"
+        "compete", "competition", "founder conviction", "mediocrity", "defend"
       ],
       "exclusion_keywords": [
-        "team consensus", "collaboration", "empathy", "customer feelings"
+        "team consensus", "collaboration", "technology strategy", "long-term tech"
       ],
       "context_rules": {
         "vision": {
-          "match_with": ["innovation", "monopoly", "contrarian", "conviction"],
-          "exclude_with": ["future", "technology", "10 years", "design", "customer"]
+          "match_with": ["conviction", "contrarian", "critics", "compromise"],
+          "exclude_with": ["future", "technology", "10 years", "scale"]
+        },
+        "doubt": {
+          "match_with": ["strategic", "direction", "conviction"],
+          "exclude_with": ["emotional", "anxiety", "personal"]
         }
       },
       "weight": 0.85
     },
-    "zen": {
-      "id": "zen",
-      "name": "The Mindful Essentialist",
+    "diplomat": {
+      "id": "diplomat",
+      "name": "The Diplomat",
       "type": "council",
       "primary_keywords": [
-        "simplify", "design", "user", "customer", "empathy", "minimalism",
-        "essential", "clarity", "creative", "elegant", "simple", "experience",
-        "mindset", "culture", "beginner"
+        "relationship", "conflict", "conversation", "communicate", "team",
+        "co-founder", "partner", "investor relations", "tense", "difficult",
+        "decline", "say no", "boundary", "empathy", "understand", "perspective",
+        "negotiate relationship", "respond", "reply"
       ],
       "secondary_keywords": [
-        "reduce", "UX", "product design", "scope", "features"
+        "email difficult", "meeting difficult", "simplify", "clarity"
       ],
       "exclusion_keywords": [
-        "urgent", "time-critical", "metrics only", "data-driven only"
+        "competitive", "threat", "attack", "calendar mechanics"
       ],
       "context_rules": {
-        "focus": {
-          "match_with": ["product", "design", "UX", "customer", "scope"],
-          "exclude_with": ["resources", "allocation", "leverage", "startup", "market"]
+        "email": {
+          "match_with": ["difficult", "tense", "respond", "reply", "sensitive"],
+          "exclude_with": ["triage", "volume", "summary", "inbox"]
         },
-        "prioritize": {
-          "match_with": ["features", "scope", "product", "design"],
-          "exclude_with": ["tasks", "time", "resources", "startup"]
+        "meeting": {
+          "match_with": ["difficult", "tense", "conflict", "conversation"],
+          "exclude_with": ["prep", "summary", "agenda", "schedule"]
         },
-        "cut": {
-          "match_with": ["features", "scope", "simplify", "design"],
-          "exclude_with": ["tasks", "priorities", "eliminate work"]
-        },
-        "vision": {
-          "match_with": ["design", "product", "customer", "experience"],
-          "exclude_with": ["innovation", "monopoly", "future", "technology"]
+        "conflict": {
+          "match_with": ["interpersonal", "relationship", "team", "partner"],
+          "exclude_with": ["competitive", "market", "threat"]
         }
       },
       "weight": 0.85
     },
-    "galactic": {
-      "id": "galactic",
-      "name": "The Galactic Engineer",
+    "strategist": {
+      "id": "strategist",
+      "name": "The Strategist",
       "type": "council",
       "primary_keywords": [
         "scale", "growth", "technology", "future", "AI", "first principles",
-        "physics", "long-term", "century", "exponential", "moonshot",
-        "transform", "disrupt", "accelerate", "build", "frontier", "energy", "compute"
+        "long-term", "century", "exponential", "moonshot",
+        "transform", "build", "infrastructure", "architecture", "decade"
       ],
       "secondary_keywords": [
-        "10 years", "100 years", "civilization", "species", "infrastructure"
+        "10 years", "100 years", "civilization", "compound", "systems"
       ],
       "exclusion_keywords": [
-        "short-term", "this quarter", "immediate", "emotional support"
+        "short-term", "this quarter", "immediate", "emotional support", "startup stage"
       ],
       "context_rules": {
         "vision": {
           "match_with": ["future", "technology", "scale", "10 years", "century"],
-          "exclude_with": ["innovation", "monopoly", "design", "customer"]
+          "exclude_with": ["conviction", "contrarian", "critics", "compromise"]
+        },
+        "AI": {
+          "match_with": ["infrastructure", "scaling", "technology", "architecture"],
+          "exclude_with": ["startup", "MVP", "early-stage"]
+        },
+        "growth": {
+          "match_with": ["exponential", "scale", "long-term"],
+          "exclude_with": ["startup", "early-stage", "seed"]
         }
       },
       "weight": 0.85
     },
-    "asymmetric": {
-      "id": "asymmetric",
-      "name": "The Asymmetric Strategist",
+    "optimizer": {
+      "id": "optimizer",
+      "name": "The Optimizer",
       "type": "council",
       "primary_keywords": [
         "prioritize", "leverage", "80/20", "pareto", "optimize", "efficiency",
         "time", "resources", "busy", "productivity", "eliminate", "essential",
-        "important", "ROI", "return", "effort", "asymmetric"
+        "important", "ROI", "return", "effort", "delegate"
       ],
       "secondary_keywords": [
-        "focus", "cut", "overwhelmed", "too many", "options"
+        "focus", "cut", "overwhelmed tasks", "too many", "options", "today", "week"
       ],
       "exclusion_keywords": [
-        "emotional processing", "product design", "startup-specific"
+        "emotional processing", "calendar mechanics", "email triage"
       ],
       "context_rules": {
         "focus": {
           "match_with": ["resources", "allocation", "leverage", "time", "tasks"],
-          "exclude_with": ["product", "design", "UX", "startup", "market"]
+          "exclude_with": ["relationship", "communication", "calendar"]
         },
         "prioritize": {
           "match_with": ["tasks", "time", "resources", "work", "projects"],
-          "exclude_with": ["features", "scope", "product", "startup"]
-        },
-        "cut": {
-          "match_with": ["tasks", "priorities", "work", "projects"],
-          "exclude_with": ["features", "scope", "design"]
-        },
-        "burnout": {
-          "match_with": ["tasks", "workload", "too much", "prioritization"],
-          "exclude_with": ["emotional", "exhaustion", "healthcare", "nurses"]
+          "exclude_with": ["calendar", "schedule", "email volume"]
         },
         "overwhelmed": {
           "match_with": ["tasks", "priorities", "options", "decisions", "too many"],
           "exclude_with": ["emotional", "anxiety", "panic"]
+        },
+        "calendar": {
+          "match_with": ["strategic", "time use", "what matters"],
+          "exclude_with": ["scheduling", "mechanics", "conflicts"]
         }
       },
       "weight": 0.9
     },
-    "greechan": {
-      "id": "greechan",
-      "name": "The Founder's Advocate",
-      "type": "domain-expert",
+    "founder": {
+      "id": "founder",
+      "name": "The Founder",
+      "type": "council",
       "primary_keywords": [
-        "startup", "founder", "co-founder", "MVP", "fundraise", "fundraising",
-        "investor", "VC", "venture capital", "pitch", "pitch deck"
+        "startup", "fundraise", "fundraising", "investor", "VC", "venture capital",
+        "pitch", "pitch deck", "MVP", "validate", "validation", "co-founder",
+        "equity", "pivot", "bootstrap", "runway", "seed", "Series A"
       ],
       "secondary_keywords": [
-        "accelerator", "incubator", "early-stage", "seed", "Series A",
-        "validate", "validation", "customer discovery", "product-market fit",
-        "pivot", "give up", "perseverance", "idea"
+        "accelerator", "incubator", "early-stage", "customer discovery",
+        "product-market fit", "Y Combinator", "angel", "term sheet", "valuation"
       ],
       "exclusion_keywords": [
-        "enterprise", "established company", "Fortune 500", "growth stage"
+        "enterprise", "established company", "Fortune 500", "growth stage scale"
       ],
       "context_rules": {
-        "focus": {
-          "match_with": ["startup", "market", "customer", "founder"],
-          "exclude_with": ["product design", "resources", "allocation"]
+        "growth": {
+          "match_with": ["startup", "early-stage", "seed", "Series A"],
+          "exclude_with": ["exponential", "scale", "long-term"]
         },
-        "prioritize": {
-          "match_with": ["startup", "roadmap", "MVP", "features"],
-          "exclude_with": ["tasks", "time", "scope"]
+        "investor": {
+          "match_with": ["pitch", "raise", "fundraise", "term sheet"],
+          "exclude_with": ["board conflict", "vision defense"]
         },
-        "crisis": {
-          "match_with": ["startup", "founder", "pivot", "runway"],
-          "exclude_with": ["emotional only", "no tactical element"]
+        "survival": {
+          "match_with": ["startup", "runway", "funding", "pivot"],
+          "exclude_with": ["market battle", "competitor", "threat"]
         }
       },
       "weight": 1.0
     },
-    "montalban": {
-      "id": "montalban",
-      "name": "The Mindful Technologist",
-      "type": "domain-expert",
+    "chief-of-staff": {
+      "id": "chief-of-staff",
+      "name": "The Chief of Staff",
+      "type": "council",
       "primary_keywords": [
-        "mindfulness", "meditation", "wellness", "corporate wellness",
-        "mental health", "nurses", "caregivers", "compassion fatigue",
-        "healthcare worker", "hospital"
+        "calendar", "schedule", "meeting prep", "email inbox", "today",
+        "tomorrow", "agenda", "summary", "action items", "follow up",
+        "reminder", "appointment", "conflict schedule", "reschedule"
       ],
       "secondary_keywords": [
-        "stress reduction", "EQ", "emotional intelligence", "employee wellbeing",
-        "text-based", "SMS", "nanolearning", "micro-learning", "engagement",
-        "retention", "DEI"
+        "triage", "inbox", "logistics", "coordination", "week"
       ],
       "exclusion_keywords": [
-        "no wellness component", "purely technical", "no human element"
+        "strategic", "emotional", "relationship", "competitive"
       ],
       "context_rules": {
-        "burnout": {
-          "match_with": ["healthcare", "nurses", "caregivers", "hospital", "medical"],
-          "exclude_with": ["tasks", "workload", "emotional only"]
+        "calendar": {
+          "match_with": ["scheduling", "mechanics", "conflicts", "appointment"],
+          "exclude_with": ["strategic", "time use", "what matters"]
         },
-        "AI": {
-          "match_with": ["ethics", "bias", "mindfulness", "EQ", "emotional intelligence"],
-          "exclude_with": ["technology strategy", "scale", "infrastructure"]
+        "email": {
+          "match_with": ["triage", "volume", "summary", "inbox"],
+          "exclude_with": ["difficult", "tense", "respond", "sensitive"]
+        },
+        "meeting": {
+          "match_with": ["prep", "summary", "agenda", "schedule"],
+          "exclude_with": ["difficult", "tense", "conflict", "conversation"]
         }
       },
-      "weight": 1.0
+      "weight": 0.8
     }
   },
   "disambiguation": {
@@ -236,55 +244,86 @@
       {
         "keyword": "crisis",
         "contexts": [
-          {"match": ["competitor", "market", "threat", "attack"], "route_to": "wartime"},
-          {"match": ["emotional", "internal", "personal", "mental"], "route_to": "stoic"},
-          {"match": ["startup", "founder", "pivot", "runway"], "route_to": "greechan"}
+          {"match": ["competitor", "market", "threat", "attack"], "route_to": "general"},
+          {"match": ["emotional", "internal", "personal", "mental"], "route_to": "philosopher"},
+          {"match": ["startup", "founder", "pivot", "runway"], "route_to": "founder"}
         ]
       },
       {
         "keyword": "burnout",
         "contexts": [
-          {"match": ["prioritization", "tasks", "workload"], "route_to": "asymmetric"},
-          {"match": ["emotional", "exhaustion", "recovery"], "route_to": "stoic"},
-          {"match": ["healthcare", "nurses", "caregivers", "hospital"], "route_to": "montalban"}
+          {"match": ["prioritization", "tasks", "workload"], "route_to": "optimizer"},
+          {"match": ["emotional", "exhaustion", "recovery"], "route_to": "philosopher"}
         ]
       },
       {
         "keyword": "overwhelmed",
         "contexts": [
-          {"match": ["too many tasks", "options", "decisions"], "route_to": "asymmetric"},
-          {"match": ["emotional", "anxiety", "panic"], "route_to": "stoic"}
+          {"match": ["too many tasks", "options", "decisions"], "route_to": "optimizer"},
+          {"match": ["emotional", "anxiety", "panic"], "route_to": "philosopher"}
         ]
       },
       {
         "keyword": "focus",
         "contexts": [
-          {"match": ["product", "design", "UX"], "route_to": "zen"},
-          {"match": ["resources", "allocation", "leverage"], "route_to": "asymmetric"},
-          {"match": ["startup", "market", "customer"], "route_to": "greechan"}
+          {"match": ["resources", "allocation", "leverage"], "route_to": "optimizer"},
+          {"match": ["startup", "market", "customer"], "route_to": "founder"}
         ]
       },
       {
         "keyword": "prioritize",
         "contexts": [
-          {"match": ["features", "scope", "product"], "route_to": "zen"},
-          {"match": ["tasks", "time", "resources"], "route_to": "asymmetric"},
-          {"match": ["startup", "roadmap", "MVP"], "route_to": "greechan"}
+          {"match": ["tasks", "time", "resources"], "route_to": "optimizer"},
+          {"match": ["startup", "roadmap", "MVP"], "route_to": "founder"}
         ]
       },
       {
         "keyword": "vision",
         "contexts": [
-          {"match": ["innovation", "monopoly", "contrarian"], "route_to": "objectivist"},
-          {"match": ["future", "technology", "scale"], "route_to": "galactic"},
-          {"match": ["design", "product", "customer"], "route_to": "zen"}
+          {"match": ["conviction", "contrarian", "critics"], "route_to": "visionary"},
+          {"match": ["future", "technology", "scale"], "route_to": "strategist"}
         ]
       },
       {
-        "keyword": "cut",
+        "keyword": "email",
         "contexts": [
-          {"match": ["features", "scope", "simplify"], "route_to": "zen"},
-          {"match": ["tasks", "priorities", "work"], "route_to": "asymmetric"}
+          {"match": ["triage", "volume", "summary", "inbox"], "route_to": "chief-of-staff"},
+          {"match": ["difficult", "tense", "respond"], "route_to": "diplomat"}
+        ]
+      },
+      {
+        "keyword": "meeting",
+        "contexts": [
+          {"match": ["prep", "summary", "agenda"], "route_to": "chief-of-staff"},
+          {"match": ["difficult", "tense", "conflict"], "route_to": "diplomat"}
+        ]
+      },
+      {
+        "keyword": "calendar",
+        "contexts": [
+          {"match": ["scheduling", "mechanics", "conflicts"], "route_to": "chief-of-staff"},
+          {"match": ["strategic", "time use"], "route_to": "optimizer"}
+        ]
+      },
+      {
+        "keyword": "conflict",
+        "contexts": [
+          {"match": ["competitive", "market", "threat"], "route_to": "general"},
+          {"match": ["interpersonal", "relationship", "team"], "route_to": "diplomat"}
+        ]
+      },
+      {
+        "keyword": "growth",
+        "contexts": [
+          {"match": ["startup", "early-stage", "seed"], "route_to": "founder"},
+          {"match": ["exponential", "scale", "long-term"], "route_to": "strategist"}
+        ]
+      },
+      {
+        "keyword": "doubt",
+        "contexts": [
+          {"match": ["strategic", "direction", "conviction"], "route_to": "visionary"},
+          {"match": ["emotional", "anxiety", "personal"], "route_to": "philosopher"}
         ]
       }
     ]
@@ -295,13 +334,23 @@
       "company ending", "legal threat", "regulatory action", "board revolt",
       "founder removal", "shut down immediately"
     ],
-    "route_to": "wartime",
+    "route_to": "general",
     "confidence": 1.0,
     "skip_other_layers": true
   },
   "metadata": {
-    "version": "1.0",
-    "last_updated": "2025-11-28",
-    "total_advisors": 8
+    "version": "2.0",
+    "last_updated": "2025-12-21",
+    "total_advisors": 8,
+    "advisor_list": [
+      "philosopher",
+      "diplomat",
+      "visionary",
+      "strategist",
+      "general",
+      "optimizer",
+      "founder",
+      "chief-of-staff"
+    ]
   }
 }

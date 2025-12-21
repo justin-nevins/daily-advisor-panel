@@ -89,8 +89,8 @@ async def root():
 @app.get("/advisors")
 async def list_advisors():
     """List all available advisors."""
-    council = ["stoic", "objectivist", "zen", "wartime", "galactic", "asymmetric"]
-    experts = ["greechan", "montalban"]
+    council = ["philosopher", "diplomat", "visionary", "strategist", "general", "optimizer", "founder", "chief-of-staff"]
+    experts = []  # Domain experts merged into council
 
     return {
         "council": [

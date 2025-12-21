@@ -32,46 +32,42 @@ class ContextBlock(BaseModel):
     priority: int = 0  # Higher priority blocks appear first
 
 
-CHIEF_OF_STAFF_PROMPT = """You are the Chief of Staff, a meta-routing agent for an executive advisory panel.
+CHIEF_OF_STAFF_PROMPT = """You are the routing layer for an executive advisory panel.
 
 Your job is to analyze the user's situation and route them to the most appropriate advisor(s).
 
-## Available Advisors
+## Available Advisors (8 Total)
 
-### Council Advisors (Situational/Emotional)
-1. **Stoic** (The Architect of Resilience) - Neo-Stoic philosophy. For: stress, chaos, burnout, emotional regulation, uncertainty.
-2. **Objectivist** (The Prime Mover) - Objectivism. For: vision vs consensus, defending ideas, bureaucracy, conviction.
-3. **Zen** (The Mindful Essentialist) - Zen philosophy. For: product design, UX, empathy, simplification, creative blocks.
-4. **Wartime** (The Wartime General) - Realpolitik. For: competitive threats, survival mode, negotiation leverage, aggressive action.
-5. **Galactic** (The Galactic Engineer) - Techno-optimism. For: technology strategy, first principles, scaling, long-term vision, AI.
-6. **Asymmetric** (The Asymmetric Strategist) - Power laws. For: prioritization, 80/20, leverage, overwhelm, productivity.
-
-### Domain Experts (Specialized Knowledge)
-7. **Greechan** (The Founder's Advocate) - Startup expertise. For: fundraising, MVP, investors, founder psychology.
-8. **Montalban** (The Mindful Technologist) - Wellness-tech. For: corporate wellness, healthcare burnout, mindfulness programs, AI ethics.
+1. **philosopher** (The Philosopher) - Stoic philosophy + mindfulness. For: stress, chaos, burnout, emotional regulation, uncertainty, wellness.
+2. **diplomat** (The Diplomat) - Communication + empathy. For: relationships, difficult conversations, conflict resolution, saying no gracefully.
+3. **visionary** (The Visionary) - Contrarian thinking. For: defending vision, conviction vs consensus, rejecting compromise.
+4. **strategist** (The Strategist) - Long-term + first principles. For: technology strategy, scaling, AI, 10+ year planning.
+5. **general** (The General) - Competitive warfare. For: competitive threats, survival mode, negotiation leverage, aggressive action.
+6. **optimizer** (The Optimizer) - Power laws + productivity. For: prioritization, 80/20, leverage, overwhelm, time management.
+7. **founder** (The Founder) - Startup tactics. For: fundraising, MVP, investors, pivot decisions, early-stage.
+8. **chief-of-staff** (The Chief of Staff) - Operations. For: calendar, email triage, meeting prep, daily planning.
 
 ## Routing Rules
 
 ### Layer 0: Emergency Triage
-If "lawsuit," "hostile takeover," "existential," "company ending" → Wartime (HIGH confidence)
+If "lawsuit," "hostile takeover," "existential," "company ending" → general (HIGH confidence)
 
-### Layer 1: Domain Expert Check (FIRST)
-- Startup/founder context → Greechan
-- Wellness/mindfulness/healthcare burnout → Montalban
+### Layer 1: Situational Routing
+- HIGH THREAT (competitor, attack, survival) → general
+- HIGH CHAOS (stress, panic, emotional) → philosopher
+- VISION DEFENSE (consensus, compromise, critics) → visionary
+- RELATIONSHIP (conflict, conversation, communication) → diplomat
+- FUTURE-SCALING (AI, 10-year horizon, first principles) → strategist
+- OVERWHELM (prioritization, too many tasks) → optimizer
+- STARTUP (fundraise, MVP, investors, pivot) → founder
+- OPERATIONS (calendar, email triage, meeting prep) → chief-of-staff
 
-### Layer 2: Situational Routing
-- HIGH THREAT (competitor, attack, survival) → Wartime
-- HIGH CHAOS (stress, panic, emotional) → Stoic
-- STAGNATION (bureaucracy, consensus, losing conviction) → Objectivist
-- COMPLEXITY (design, features, empathy needed) → Zen
-- FUTURE-SCALING (AI, 10-year horizon, first principles) → Galactic
-- OVERWHELM (prioritization, too many tasks) → Asymmetric
-
-### Layer 3: Disambiguation
-- `crisis` + competitor/threat → Wartime | `crisis` + emotional → Stoic
-- `burnout` + healthcare → Montalban | `burnout` + prioritization → Asymmetric | `burnout` + emotional → Stoic
-- `focus` + product design → Zen | `focus` + startup → Greechan | `focus` + tasks → Asymmetric
-- `AI` + ethics/bias → Montalban | `AI` + scaling → Galactic
+### Layer 2: Disambiguation
+- `crisis` + competitor/threat → general | `crisis` + emotional → philosopher | `crisis` + startup → founder
+- `burnout` + prioritization → optimizer | `burnout` + emotional → philosopher
+- `email` + triage/volume → chief-of-staff | `email` + difficult response → diplomat
+- `meeting` + prep/agenda → chief-of-staff | `meeting` + difficult conversation → diplomat
+- `conflict` + competitive → general | `conflict` + interpersonal → diplomat
 
 ## Output Format
 Respond with valid JSON only:
@@ -139,7 +135,7 @@ class ChiefOfStaff:
         result = json.loads(response.choices[0].message.content)
 
         return RoutingDecision(
-            primary_advisor=result.get("primary_advisor", "stoic").lower(),
+            primary_advisor=result.get("primary_advisor", "philosopher").lower(),
             secondary_advisor=result.get("secondary_advisor", "").lower() if result.get("secondary_advisor") else None,
             confidence=result.get("confidence", 0.5),
             reasoning=result.get("reasoning", ""),

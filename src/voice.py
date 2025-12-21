@@ -34,7 +34,7 @@ class VoiceEngine:
         self.model = config.elevenlabs.model
 
     def get_voice_id(self, advisor_id: str) -> str:
-        return self.voices.get(advisor_id, self.voices.get("stoic"))
+        return self.voices.get(advisor_id, self.voices.get("philosopher"))
 
     def text_to_speech(self, text: str, advisor_id: str, stream: bool = False):
         voice_id = self.get_voice_id(advisor_id)

@@ -49,18 +49,16 @@ class ElevenLabsConfig(BaseModel):
     api_key: str = os.getenv("ELEVENLABS_API_KEY", "")
     model: str = "eleven_flash_v2_5"
 
-    # Voice IDs for each advisor (to be configured)
+    # Voice IDs for each advisor
     voices: dict = {
-        # Council Advisors
-        "stoic": "wSO34DbFKBGmeCNpJL5K",      # Updated voice
-        "objectivist": "ErXwobaYiN019PkySvjV",  # Antoni - confident
-        "zen": "EXAVITQu4vr4xnSDxMaL",         # Bella - serene
-        "wartime": "pSfivq1mIHnYTVwluxnz",     # Updated voice
-        "galactic": "pFZP5JQG7iQjIQuC4Bku",    # Lily - inspirational
-        "asymmetric": "TX3LPaxmHKxFdv7VOQHJ",  # Liam - sharp
-        # Domain Experts
-        "greechan": "iP95p4xoKVk53GoZ742B",   # Chris - direct, encouraging
-        "montalban": "onwK4e9ZLuTAKqWW03F9",  # Daniel - warm, practical
+        "philosopher": "wSO34DbFKBGmeCNpJL5K",    # Calm, wise
+        "diplomat": "EXAVITQu4vr4xnSDxMaL",       # Bella - warm, thoughtful
+        "visionary": "ErXwobaYiN019PkySvjV",      # Antoni - confident
+        "strategist": "pFZP5JQG7iQjIQuC4Bku",    # Lily - inspirational
+        "general": "pSfivq1mIHnYTVwluxnz",       # Direct, decisive
+        "optimizer": "TX3LPaxmHKxFdv7VOQHJ",     # Liam - sharp
+        "founder": "iP95p4xoKVk53GoZ742B",       # Chris - direct, encouraging
+        "chief-of-staff": "onwK4e9ZLuTAKqWW03F9", # Daniel - efficient, organized
     }
 
 

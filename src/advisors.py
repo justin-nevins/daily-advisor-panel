@@ -145,12 +145,12 @@ def load_all_advisors() -> dict[str, AdvisorInfo]:
 
 # Advisor ID to display name mapping
 ADVISOR_NAMES = {
-    "stoic": "The Architect of Resilience",
-    "objectivist": "The Prime Mover",
-    "zen": "The Mindful Essentialist",
-    "wartime": "The Wartime General",
-    "galactic": "The Galactic Engineer",
-    "asymmetric": "The Asymmetric Strategist",
-    "greechan": "The Founder's Advocate",
-    "montalban": "The Mindful Technologist"
+    "philosopher": "The Philosopher",
+    "diplomat": "The Diplomat",
+    "visionary": "The Visionary",
+    "strategist": "The Strategist",
+    "general": "The General",
+    "optimizer": "The Optimizer",
+    "founder": "The Founder",
+    "chief-of-staff": "The Chief of Staff"
 }

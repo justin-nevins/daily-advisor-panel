@@ -127,14 +127,14 @@ async def draft_email(request: DraftRequest) -> DraftResponse:
         "email_id": "abc123",  # Optional: specific email to reply to
         "thread_id": "thread123",  # Optional: thread context
         "instructions": "politely decline the meeting",
-        "advisor": "stoic",  # Optional: specific advisor (auto-routes if not specified)
+        "advisor": "optimizer",  # Optional: specific advisor (auto-routes if not specified)
         "user_id": "user123"  # Optional
     }
     
     Response:
     {
         "draft": "Dear John, ...",
-        "advisor_used": "stoic",
+        "advisor_used": "optimizer",
         "notes": "Consider mentioning alternative times"
     }
     """
@@ -260,7 +260,7 @@ Provide:
 3. Important details to remember"""
         
         result = panel.consult_specific_advisor(
-            advisor_id="wartime",  # Wartime CEO for action-oriented summaries
+            advisor_id="chief-of-staff",  # Chief of Staff for action-oriented summaries
             user_query=summary_query
         )
         
@@ -279,7 +279,7 @@ Provide:
         return {
             'thread': thread,
             'ai_summary': result.content,
-            'analyzed_by': 'wartime',
+            'analyzed_by': 'chief-of-staff',
             'timestamp': datetime.now().isoformat()
         }
         
