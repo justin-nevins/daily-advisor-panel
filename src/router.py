@@ -102,11 +102,11 @@ class ChiefOfStaff:
         result = json.loads(response.choices[0].message.content)
 
         return RoutingDecision(
-            primary_advisor=result.get("primary_advisor", "stoic").lower(),
+            primary_advisor=(result.get("primary_advisor") or "stoic").lower(),
             secondary_advisor=result.get("secondary_advisor", "").lower() if result.get("secondary_advisor") else None,
             confidence=result.get("confidence", 0.5),
-            reasoning=result.get("reasoning", ""),
-            situation_type=result.get("situation_type", "SITUATIONAL")
+            reasoning=result.get("reasoning") or "",
+            situation_type=result.get("situation_type") or "SITUATIONAL"
         )
 
     def get_advisor_name(self, advisor_id: str) -> str:
