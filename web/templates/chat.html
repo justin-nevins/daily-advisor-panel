@@ -347,6 +347,17 @@
                 console.error('Speech recognition error:', event.error);
                 isRecording = false;
                 document.getElementById('mic-btn').classList.remove('recording');
+
+                // Show user-friendly error messages
+                const errorMessages = {
+                    'not-allowed': 'Microphone access denied. Please allow microphone permissions in your browser settings.',
+                    'audio-capture': 'No microphone found. Please check your audio input device.',
+                    'network': 'Network error. Speech recognition requires an internet connection.',
+                    'aborted': 'Speech recognition was aborted.',
+                    'service-not-allowed': 'Speech recognition service not allowed. Try using Chrome.'
+                };
+                const msg = errorMessages[event.error] || `Speech recognition error: ${event.error}`;
+                alert(msg);
             };
         }
 
