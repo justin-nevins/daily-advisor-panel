@@ -23,6 +23,7 @@
 - `.env` - Environment variables
 
 ## Current Status
+- do-stoic API deployment (api.nevins.cloud, port 8001) retired 2026-12-14; see PROJECT_LOG.md (Plane LIFE-49)
 - Deployed to Railway: https://web-production-8ed2af.up.railway.app
 - Web interface complete with voice I/O
 - Password protection enabled
